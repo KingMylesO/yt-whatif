@@ -85,6 +85,20 @@ PRESETS = {
     "volcano": dict(chords=[[38, 45, 50, 53], [34, 41, 46, 50], [36, 43, 48, 52], [33, 40, 45, 49]], bar=8.0, step=0.5, bright=0.6),
     "volcano_s": dict(chords=[[38, 45, 50, 53], [34, 41, 46, 50], [36, 43, 48, 52], [33, 40, 45, 49]], bar=4.0, step=0.25, bright=0.85),
     "abyss_s": dict(chords=[[40, 47, 52, 59], [43, 50, 55, 59], [38, 45, 50, 57], [36, 43, 50, 55]], bar=4.0, step=0.375, bright=0.7),
+    # batch 08 meteor (worker A adds presets below this line)
+    "meteor": dict(chords=[[46, 53, 60, 62], [43, 50, 58, 62], [39, 46, 55, 62], [41, 48, 55, 60]], bar=7.5, step=0.375, bright=0.7),
+    "meteor_s": dict(chords=[[46, 53, 60, 62], [43, 50, 58, 62], [39, 46, 55, 62], [41, 48, 55, 60]], bar=4.0, step=0.1875, bright=0.95),
+    "sodium_s": dict(chords=[[42, 49, 54, 57], [38, 45, 50, 57], [40, 47, 52, 59], [37, 44, 49, 56]], bar=4.0, step=0.25, bright=0.8),
+    # batch 08 lungs (worker B adds presets below this line)
+    "airflow": dict(chords=[[55, 62, 69, 71], [52, 59, 64, 69], [48, 55, 62, 67], [50, 57, 64, 66]], bar=7.0, step=0.4375, bright=0.55),
+    "airflow_s": dict(chords=[[55, 62, 69, 71], [52, 59, 64, 69], [48, 55, 62, 67], [50, 57, 64, 66]], bar=3.5, step=0.21875, bright=0.85),
+    "himalaya_s": dict(chords=[[50, 57, 64, 69], [46, 53, 60, 65], [43, 50, 57, 62], [45, 52, 59, 64]], bar=4.0, step=0.25, bright=0.8),
+    # batch 08 extras (worker C adds presets below this line)
+    "firstlight_s": dict(chords=[[52, 59, 66, 71], [48, 55, 62, 67], [45, 52, 59, 64], [47, 54, 61, 66]], bar=4.4, step=0.275, bright=0.8),
+    "pebble_s": dict(chords=[[45, 52, 57, 60], [41, 48, 53, 60], [43, 50, 55, 62], [40, 47, 52, 59]], bar=3.6, step=0.225, bright=0.9),
+    "breath_s": dict(chords=[[53, 60, 64, 69], [50, 57, 62, 65], [46, 53, 58, 65], [48, 55, 60, 67]], bar=4.8, step=0.3, bright=0.75),
+    "cephalo_s": dict(chords=[[47, 54, 59, 62], [43, 50, 55, 59], [45, 52, 57, 64], [42, 49, 54, 61]], bar=4.0, step=0.333, bright=0.8),
+    "heatday_s": dict(chords=[[44, 51, 56, 63], [41, 48, 56, 60], [39, 46, 51, 58], [42, 49, 54, 61]], bar=5.0, step=0.3125, bright=0.7),
 }
 PRESET_FOR = {"long": "space", "short_sun": "short", "short_sleep": "sleep",
               "b2_trees": "forest", "b2_asteroid": "space", "b2_med": "sea",

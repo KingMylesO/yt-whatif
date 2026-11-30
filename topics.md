@@ -34,6 +34,10 @@
 - What If Every Volcano Erupted at Once? (long; Iwo Jima eruption, Oct–Nov 2026) — Shorts: What If Every Volcano Erupted at the Same Time?; This Island Just Grew 125 Acres (Iwo Jima); This Rock Has 245 Animals Living Inside It (nodule fauna, Sci Rep Nov 2026)
 - The Crush Files #2 Why You Blush Around Your Crush; #3 Why Your Crush Gives You Butterflies
 
+## Batch 08 (2026-11-30, Monday) — all 11 uploaded Unlisted with the channel's own uploader on 2026-11-30 (~03:00 WAT)
+- What If a Meteor Storm Hit Tonight? (long; Geminids peak 13–14 Dec 2026) — Shorts: What If 40 Meteors Fell Every Second?; This Meteor Shower Comes From a Rock (3200 Phaethon); What If You Could See the Very First Stars? (JWST LAP1-B); What If Earth Made Its Own Water? (UNM, Nature Geoscience 2026); Earth Just Had Its Strangest Hot Streak (Copernicus, 18–23 Nov 2026)
+- What If You Had a Bird's Lungs? (long; owner's backlog) — Shorts: What If You Had a Bird's Lungs?; Do Geese Really Fly Over Everest?; What If You Could See Every Breath You Exhale? (Bath CO₂ study); What If You Had Blue Blood Like an Octopus? (owner's backlog)
+
 ## The Crush Files
 - #1 What Your Brain Does When Your Crush Texts Back (Short, made 2026-11-20) — uploaded Unlisted 2026-11-21: https://www.youtube.com/shorts/T460l6IQHBI
 - #2 Why You Blush Around Your Crush (batch 07, 2026-11-27) — https://www.youtube.com/shorts/OjHkAsKYO3k
@@ -45,4 +49,4 @@
 # Backlog (owner's ideas, use first)
 Space: Earth stopped spinning · falling into Jupiter · a rogue planet enters the Solar System · ~~a moon with its own moon ("moonmoons")~~ (batch 07 Short) · Earth orbiting two suns · a day longer than a year, like Venus · Earth inside a nebula
 Earth: it never stopped raining · ~~every volcano erupted at once~~ (batch 07) · oceans twice as deep · every ant disappeared · a fast-spinning early Earth with few-hour days
-Human body: only drinking seawater · frozen and woken in 100 years · blue copper-based blood like an octopus · breathing with a bird's lungs · humans kept their tails · a tardigrade's survival tricks
+Human body: only drinking seawater · frozen and woken in 100 years · ~~blue copper-based blood like an octopus~~ (batch 08 Short) · ~~breathing with a bird's lungs~~ (batch 08) · humans kept their tails · a tardigrade's survival tricks
