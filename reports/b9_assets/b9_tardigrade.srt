@@ -1,0 +1,723 @@
+1
+00:00:00,300 --> 00:00:01,770
+On December 2, 2026,
+
+2
+00:00:01,770 --> 00:00:06,696
+a team in Vienna published something strange in the journal Nature.
+
+3
+00:00:07,196 --> 00:00:12,556
+They took cells out of a tiny animal, a tardigrade, and dried them out completely.
+
+4
+00:00:12,556 --> 00:00:13,145
+Bone dry.
+
+5
+00:00:13,145 --> 00:00:14,583
+Then they added water.
+
+6
+00:00:15,083 --> 00:00:17,918
+About half of those cells came back to life.
+
+7
+00:00:17,918 --> 00:00:19,786
+Human cells in the same test?
+
+8
+00:00:19,786 --> 00:00:20,881
+Not one survived.
+
+9
+00:00:21,381 --> 00:00:23,619
+So what if your whole body could do that?
+
+10
+00:00:23,619 --> 00:00:25,967
+What if you had a tardigrade's superpowers?
+
+11
+00:00:32,100 --> 00:00:34,409
+First, meet the owner of those cells.
+
+12
+00:00:34,409 --> 00:00:36,843
+A tardigrade, also called a water bear.
+
+13
+00:00:37,343 --> 00:00:38,950
+It's an animal, not a germ.
+
+14
+00:00:38,950 --> 00:00:39,903
+But a small one.
+
+15
+00:00:39,903 --> 00:00:44,785
+Most are a millimeter long or less, so you'd need a microscope to get a good look.
+
+16
+00:00:45,285 --> 00:00:50,487
+It has a plump, segmented body and eight stubby legs, each tipped with tiny claws.
+
+17
+00:00:50,487 --> 00:00:53,468
+It walks slowly, like a bear in a sleeping bag.
+
+18
+00:00:53,968 --> 00:00:58,292
+In 1773, the German zoologist Johann Goeze described them,
+
+19
+00:00:58,292 --> 00:01:00,901
+and called them little water bears.
+
+20
+00:01:00,901 --> 00:01:05,821
+Three years later, Lazzaro Spallanzani named the group Tardigrada.
+
+21
+00:01:05,821 --> 00:01:07,536
+It means slow steppers.
+
+22
+00:01:08,036 --> 00:01:11,155
+Scientists have named about 1,300 species.
+
+23
+00:01:11,155 --> 00:01:14,126
+They live wherever there's liquid water:
+
+24
+00:01:14,126 --> 00:01:18,656
+oceans, lakes, and the thin film of water on moss and lichen.
+
+25
+00:01:18,656 --> 00:01:22,740
+They've been found above 6,000 meters in the Himalayas,
+
+26
+00:01:22,740 --> 00:01:26,082
+and more than 4,700 meters deep in the ocean.
+
+27
+00:01:26,582 --> 00:01:29,242
+And the ones living in moss have a problem.
+
+28
+00:01:29,242 --> 00:01:30,170
+Moss dries out.
+
+29
+00:01:30,170 --> 00:01:30,974
+All the time.
+
+30
+00:01:33,733 --> 00:01:38,404
+So when its little puddle disappears, a moss tardigrade does something remarkable.
+
+31
+00:01:38,904 --> 00:01:43,222
+It pulls in its head and legs, curls into a tight little barrel,
+
+32
+00:01:43,222 --> 00:01:44,706
+and lets its water go.
+
+33
+00:01:44,706 --> 00:01:46,055
+More than 95% of it.
+
+34
+00:01:46,555 --> 00:01:50,044
+Scientists call this dried-up barrel a tun.
+
+35
+00:01:50,044 --> 00:01:54,101
+Its metabolism drops to a tiny fraction of normal.
+
+36
+00:01:54,101 --> 00:01:56,535
+One team put it at about 0.1%.
+
+37
+00:01:56,535 --> 00:01:57,671
+It isn't dead.
+
+38
+00:01:57,671 --> 00:01:58,644
+It's paused.
+
+39
+00:01:59,144 --> 00:02:04,180
+Back in 2015, biologist Thomas Boothby reported special proteins that,
+
+40
+00:02:04,180 --> 00:02:07,849
+as a tardigrade dries, set into a glass-like solid.
+
+41
+00:02:07,849 --> 00:02:11,374
+They hold the cell's delicate machinery in place,
+
+42
+00:02:11,374 --> 00:02:14,107
+a bit like an insect trapped in amber.
+
+43
+00:02:14,607 --> 00:02:16,913
+Add water, and the glass melts away.
+
+44
+00:02:16,913 --> 00:02:21,334
+The tun swells, the legs come back out, and the water bear walks off.
+
+45
+00:02:21,334 --> 00:02:25,433
+The longer it stayed dry, the longer that wake-up tends to take.
+
+46
+00:02:28,167 --> 00:02:30,301
+But one big question was still open.
+
+47
+00:02:30,301 --> 00:02:32,435
+How do the cells themselves survive?
+
+48
+00:02:32,435 --> 00:02:34,925
+That's what the new study set out to test.
+
+49
+00:02:35,425 --> 00:02:39,881
+The team, led by Alwin Köhler at the Max Perutz Labs in Vienna,
+
+50
+00:02:39,881 --> 00:02:43,276
+worked with a hardy species called Ramazzottius.
+
+51
+00:02:43,776 --> 00:02:48,798
+They punctured the animals and collected hundreds of free-floating storage cells.
+
+52
+00:02:48,798 --> 00:02:53,200
+Then they dried those cells completely, on their own, outside the body,
+
+53
+00:02:53,200 --> 00:02:54,502
+and added water back.
+
+54
+00:02:55,002 --> 00:02:56,816
+Roughly half of them survived.
+
+55
+00:02:56,816 --> 00:03:01,471
+They tried the same thing with a common line of human cells grown in the lab.
+
+56
+00:03:01,471 --> 00:03:02,318
+None survived.
+
+57
+00:03:02,818 --> 00:03:05,719
+Then they looked inside, in three dimensions,
+
+58
+00:03:05,719 --> 00:03:08,878
+with a technique called cryo-electron tomography.
+
+59
+00:03:08,878 --> 00:03:11,006
+The tardigrade cells were packed.
+
+60
+00:03:11,006 --> 00:03:16,357
+Per unit of volume, they held almost three times as much dry matter as human cells:
+
+61
+00:03:16,357 --> 00:03:21,580
+crowded with granules, fat droplets, and ribosomes, the cell's protein factories.
+
+62
+00:03:22,080 --> 00:03:27,418
+The researchers suggest that this crowding could help hold everything steady as water leaves,
+
+63
+00:03:27,418 --> 00:03:29,715
+and protect the cell as it turns glassy.
+
+64
+00:03:30,215 --> 00:03:32,407
+And there was one more surprise.
+
+65
+00:03:32,407 --> 00:03:35,832
+Even in well-fed tardigrades with plenty of water,
+
+66
+00:03:35,832 --> 00:03:39,463
+83% of the ribosomes they examined were switched off.
+
+67
+00:03:39,463 --> 00:03:40,011
+Blocked.
+
+68
+00:03:40,011 --> 00:03:43,573
+As if the cells were always half-ready for disaster.
+
+69
+00:03:44,073 --> 00:03:45,944
+So here's what is confirmed:
+
+70
+00:03:45,944 --> 00:03:48,818
+isolated cells, from one species, in a lab.
+
+71
+00:03:48,818 --> 00:03:53,496
+What's still unknown is how much this explains about the whole animal.
+
+72
+00:03:53,496 --> 00:03:56,972
+And to be clear, there's no medical technology here.
+
+73
+00:03:56,972 --> 00:03:59,378
+Nobody can make human cells do this.
+
+74
+00:04:02,133 --> 00:04:03,955
+So how tough is a tun, really?
+
+75
+00:04:03,955 --> 00:04:06,384
+You'll find a lot of wild claims online.
+
+76
+00:04:06,384 --> 00:04:08,266
+Let's stick to the experiments.
+
+77
+00:04:08,766 --> 00:04:09,167
+Cold.
+
+78
+00:04:09,167 --> 00:04:09,807
+In 1983,
+
+79
+00:04:09,807 --> 00:04:16,291
+scientists collected moss in Antarctica and froze it at minus 20 degrees Celsius.
+
+80
+00:04:16,291 --> 00:04:20,614
+In 2014, more than thirty years later, they thawed it.
+
+81
+00:04:21,114 --> 00:04:23,931
+Two tardigrades and one egg came back to life.
+
+82
+00:04:23,931 --> 00:04:27,360
+One of the revived animals went on to lay nineteen eggs,
+
+83
+00:04:27,360 --> 00:04:29,135
+and fourteen of them hatched.
+
+84
+00:04:29,635 --> 00:04:30,099
+Space.
+
+85
+00:04:30,099 --> 00:04:31,490
+In September 2007,
+
+86
+00:04:31,490 --> 00:04:38,059
+a Swedish-led experiment sent dried tardigrades into orbit on the Foton-M3 satellite,
+
+87
+00:04:38,059 --> 00:04:41,304
+for ten days, open to the vacuum of space.
+
+88
+00:04:41,804 --> 00:04:45,748
+Most of them survived the vacuum and the cosmic radiation.
+
+89
+00:04:45,748 --> 00:04:49,963
+But the ones hit by full, unfiltered sunlight fared far worse.
+
+90
+00:04:49,963 --> 00:04:51,255
+Only a few made it.
+
+91
+00:04:51,255 --> 00:04:54,858
+Still, the survivors laid eggs that hatched normally.
+
+92
+00:04:57,600 --> 00:05:00,150
+Halfway through the records, a quick favour.
+
+93
+00:05:00,150 --> 00:05:04,613
+If this is blowing your mind, a like and a subscribe really help the channel.
+
+94
+00:05:05,113 --> 00:05:05,843
+Radiation.
+
+95
+00:05:05,843 --> 00:05:07,010
+In a 2006 study,
+
+96
+00:05:07,010 --> 00:05:11,389
+half of one species survived about 5,000 gray of gamma rays,
+
+97
+00:05:11,389 --> 00:05:13,725
+at least for the first two days.
+
+98
+00:05:13,725 --> 00:05:19,709
+For a person, about five gray all at once is likely to be fatal without treatment.
+
+99
+00:05:19,709 --> 00:05:22,409
+That's roughly a thousand times more.
+
+100
+00:05:22,909 --> 00:05:25,583
+But surviving isn't the same as being fine.
+
+101
+00:05:25,583 --> 00:05:27,014
+Above about 1,000 gray,
+
+102
+00:05:27,014 --> 00:05:31,118
+the tardigrades in that study couldn't produce young that hatched.
+
+103
+00:05:31,618 --> 00:05:36,006
+One species even makes its own shield, a protein called Dsup,
+
+104
+00:05:36,006 --> 00:05:38,020
+short for damage suppressor.
+
+105
+00:05:38,020 --> 00:05:42,624
+In 2016, Japanese researchers put it into human cells in a dish,
+
+106
+00:05:42,624 --> 00:05:47,012
+and X-ray damage to their DNA dropped by about forty percent.
+
+107
+00:05:47,512 --> 00:05:49,896
+Heat is where the myths creep in.
+
+108
+00:05:49,896 --> 00:05:53,654
+You'll read that tuns survive more than 150 degrees.
+
+109
+00:05:53,654 --> 00:05:56,327
+That comes from very short exposures.
+
+110
+00:05:56,327 --> 00:06:02,324
+In a 2020 study, dried tuns held at about 63 degrees for a full day were half dead.
+
+111
+00:06:02,824 --> 00:06:03,445
+And time.
+
+112
+00:06:03,445 --> 00:06:06,481
+You might read that they can wait a century.
+
+113
+00:06:06,481 --> 00:06:11,310
+The longest well-documented case is about twenty years, in dried moss.
+
+114
+00:06:11,310 --> 00:06:12,276
+Still amazing.
+
+115
+00:06:12,276 --> 00:06:13,449
+Just not forever.
+
+116
+00:06:16,200 --> 00:06:16,531
+Okay.
+
+117
+00:06:16,531 --> 00:06:19,114
+Let's give you the full tardigrade kit.
+
+118
+00:06:19,114 --> 00:06:20,836
+This part is pure what-if.
+
+119
+00:06:20,836 --> 00:06:23,485
+No experiment has done anything like it.
+
+120
+00:06:23,985 --> 00:06:26,624
+Your body is roughly 60 percent water.
+
+121
+00:06:26,624 --> 00:06:29,401
+As a tun, you'd let almost all of it go.
+
+122
+00:06:29,901 --> 00:06:31,286
+By our rough math,
+
+123
+00:06:31,286 --> 00:06:37,598
+a 70-kilogram person who lost 95% of their water would end up around 30 kilograms.
+
+124
+00:06:37,598 --> 00:06:39,599
+A curled-up, crinkly husk.
+
+125
+00:06:40,099 --> 00:06:43,278
+Every one of your cells would need the new tricks:
+
+126
+00:06:43,278 --> 00:06:47,791
+packed insides, glassy proteins, protein factories ready to switch off,
+
+127
+00:06:47,791 --> 00:06:50,207
+and maybe some Dsup guarding your DNA.
+
+128
+00:06:50,707 --> 00:06:52,283
+And you're not one cell.
+
+129
+00:06:52,283 --> 00:06:56,813
+One careful estimate puts an adult human at around 30 trillion cells,
+
+130
+00:06:56,813 --> 00:07:00,949
+organized into organs that would all have to stop, and restart,
+
+131
+00:07:00,949 --> 00:07:01,540
+together.
+
+132
+00:07:01,540 --> 00:07:04,560
+Nobody knows if anything that big could do it.
+
+133
+00:07:07,300 --> 00:07:09,067
+So, day one of your new life.
+
+134
+00:07:09,067 --> 00:07:11,625
+A heat wave hits, and your water runs out.
+
+135
+00:07:12,125 --> 00:07:15,237
+A normal human body can't stop needing water.
+
+136
+00:07:15,237 --> 00:07:15,929
+Yours can.
+
+137
+00:07:15,929 --> 00:07:20,009
+You lie down, pull in your arms and legs, and start to dry.
+
+138
+00:07:20,509 --> 00:07:23,125
+In the lab, tardigrades are dried slowly.
+
+139
+00:07:23,125 --> 00:07:25,741
+In one study, the drying took three days.
+
+140
+00:07:25,741 --> 00:07:27,655
+So, by our guess, would yours.
+
+141
+00:07:28,155 --> 00:07:29,780
+By day three, you're a tun.
+
+142
+00:07:29,780 --> 00:07:32,850
+No breathing you'd notice, no heartbeat you'd feel.
+
+143
+00:07:32,850 --> 00:07:33,633
+Just waiting.
+
+144
+00:07:36,367 --> 00:07:37,331
+Now jump ahead.
+
+145
+00:07:37,331 --> 00:07:41,383
+Like that Antarctic moss, you're frozen solid for thirty years.
+
+146
+00:07:41,883 --> 00:07:43,321
+Then someone adds water.
+
+147
+00:07:43,321 --> 00:07:48,175
+For the tardigrade from the moss, it took about two weeks to crawl and eat again.
+
+148
+00:07:48,175 --> 00:07:51,231
+By our guess, your wake-up would be just as groggy.
+
+149
+00:07:51,731 --> 00:07:54,039
+Your friends have aged three decades.
+
+150
+00:07:54,039 --> 00:07:55,849
+Your phone is a museum piece.
+
+151
+00:07:55,849 --> 00:07:58,470
+And you have no memory of the wait at all.
+
+152
+00:08:01,233 --> 00:08:04,235
+So could you ride on the outside of a spacecraft?
+
+153
+00:08:04,235 --> 00:08:05,338
+The vacuum, maybe.
+
+154
+00:08:05,338 --> 00:08:07,114
+The tardigrades handled that.
+
+155
+00:08:07,614 --> 00:08:09,940
+But the sunlight up there is brutal.
+
+156
+00:08:09,940 --> 00:08:12,459
+The tuns that got full sun mostly died.
+
+157
+00:08:12,459 --> 00:08:16,980
+So you'd want shade, and a ride home, and a drink of water on arrival.
+
+158
+00:08:17,833 --> 00:08:19,103
+And here's the twist.
+
+159
+00:08:19,103 --> 00:08:22,367
+A water bear isn't tough the way a superhero is tough.
+
+160
+00:08:22,867 --> 00:08:24,322
+Awake, it's fragile.
+
+161
+00:08:24,322 --> 00:08:29,632
+In that 2020 heat study, active tardigrades in water at about 37 degrees,
+
+162
+00:08:29,632 --> 00:08:34,360
+roughly your body temperature, were half dead after a single day.
+
+163
+00:08:34,860 --> 00:08:39,143
+Most of the records you just heard, the cold, the vacuum, the heat,
+
+164
+00:08:39,143 --> 00:08:43,234
+were set by dried or frozen animals, not by walking water bears.
+
+165
+00:08:43,234 --> 00:08:45,727
+Their superpower isn't fighting danger.
+
+166
+00:08:45,727 --> 00:08:48,220
+It's switching off, and waiting it out.
+
+167
+00:08:48,720 --> 00:08:51,717
+The new study suggests that waiting is built in.
+
+168
+00:08:51,717 --> 00:08:52,903
+Even on a good day,
+
+169
+00:08:52,903 --> 00:08:56,773
+their cells keep most of their protein factories switched off,
+
+170
+00:08:56,773 --> 00:08:58,645
+ready to stop at short notice.
+
+171
+00:08:59,145 --> 00:09:00,967
+And awake, they don't live long.
+
+172
+00:09:00,967 --> 00:09:02,902
+A few months to a couple of years.
+
+173
+00:09:02,902 --> 00:09:05,008
+The tun is how they stretch that out.
+
+174
+00:09:05,508 --> 00:09:10,219
+So with a tardigrade's superpowers, you wouldn't be the hero who walks through fire.
+
+175
+00:09:10,219 --> 00:09:14,536
+You'd be the one who curls up, goes quiet, and is still there when it's over.
+
+176
+00:09:15,400 --> 00:09:16,340
+Back in Vienna,
+
+177
+00:09:16,340 --> 00:09:21,101
+about half of those dried tardigrade cells woke up when the water came back.
+
+178
+00:09:21,101 --> 00:09:22,542
+The human cells didn't.
+
+179
+00:09:22,542 --> 00:09:25,486
+For now, that trick belongs to the water bears.
+
+180
+00:09:25,986 --> 00:09:29,994
+So if you could switch off and wake up later, when would you choose to wake up?
+
+181
+00:09:29,994 --> 00:09:31,211
+Tell me in the comments.

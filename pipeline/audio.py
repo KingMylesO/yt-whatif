@@ -99,6 +99,19 @@ PRESETS = {
     "breath_s": dict(chords=[[53, 60, 64, 69], [50, 57, 62, 65], [46, 53, 58, 65], [48, 55, 60, 67]], bar=4.8, step=0.3, bright=0.75),
     "cephalo_s": dict(chords=[[47, 54, 59, 62], [43, 50, 55, 59], [45, 52, 57, 64], [42, 49, 54, 61]], bar=4.0, step=0.333, bright=0.8),
     "heatday_s": dict(chords=[[44, 51, 56, 63], [41, 48, 56, 60], [39, 46, 51, 58], [42, 49, 54, 61]], bar=5.0, step=0.3125, bright=0.7),
+    # batch 09 extras (worker C): icy-moon wonder (E lydian), ocean swell (slow F), phosphor lab (bright B dorian), glacial (cool C# minor)
+    "ex9_icemoon_s": dict(chords=[[52, 59, 63, 70], [49, 56, 63, 66], [45, 52, 59, 63], [47, 54, 61, 66]], bar=4.2, step=0.2625, bright=0.85),
+    "ex9_swell_s": dict(chords=[[41, 48, 53, 57], [46, 53, 58, 62], [43, 50, 55, 58], [45, 52, 57, 60]], bar=4.6, step=0.2875, bright=0.75),
+    "ex9_phosphor_s": dict(chords=[[47, 54, 61, 62], [45, 52, 57, 61], [43, 50, 55, 62], [45, 52, 59, 64]], bar=3.4, step=0.2125, bright=0.95),
+    "ex9_glacial_s": dict(chords=[[49, 56, 61, 64], [45, 52, 57, 64], [42, 49, 54, 61], [44, 51, 56, 63]], bar=4.8, step=0.3, bright=0.7),
+    # batch 09 tardigrade (worker B): curious microscope (warm G mixolydian, plucky), teaser, lunar hush (sparse A minor)
+    "td9_micro": dict(chords=[[55, 62, 65, 71], [53, 60, 64, 69], [50, 57, 65, 67], [48, 55, 62, 64]], bar=6.4, step=0.4, bright=0.6),
+    "td9_micro_s": dict(chords=[[55, 62, 65, 71], [53, 60, 64, 69], [50, 57, 65, 67], [48, 55, 62, 64]], bar=3.2, step=0.2, bright=0.85),
+    "td9_moon_s": dict(chords=[[45, 52, 57, 60], [41, 48, 55, 60], [43, 50, 57, 59], [40, 47, 52, 55]], bar=4.4, step=0.275, bright=0.7),
+    # batch 09 black hole (worker A): slow, low F# minor "gravity well", teaser, and a bright cold "frost" Short
+    "bh9_gravity": dict(chords=[[42, 49, 54, 61], [38, 45, 52, 57], [40, 47, 54, 59], [37, 44, 51, 56]], bar=9.0, step=0.5625, bright=0.5),
+    "bh9_gravity_s": dict(chords=[[42, 49, 54, 61], [38, 45, 52, 57], [40, 47, 54, 59], [37, 44, 51, 56]], bar=4.5, step=0.28125, bright=0.8),
+    "bh9_frost_s": dict(chords=[[51, 58, 63, 65], [47, 54, 59, 66], [49, 56, 61, 63], [44, 51, 58, 63]], bar=4.4, step=0.22, bright=0.9),
 }
 PRESET_FOR = {"long": "space", "short_sun": "short", "short_sleep": "sleep",
               "b2_trees": "forest", "b2_asteroid": "space", "b2_med": "sea",

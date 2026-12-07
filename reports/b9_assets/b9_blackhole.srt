@@ -1,0 +1,711 @@
+1
+00:00:00,300 --> 00:00:05,862
+On December 2, the European Space Agency named the closest black hole we know of.
+
+2
+00:00:06,362 --> 00:00:08,051
+It's called Gaia BH21.
+
+3
+00:00:08,051 --> 00:00:10,508
+It's about 650 light-years away,
+
+4
+00:00:10,508 --> 00:00:15,422
+it has about ten times the mass of the Sun, and until last week,
+
+5
+00:00:15,422 --> 00:00:17,342
+nobody knew it was there.
+
+6
+00:00:17,842 --> 00:00:18,802
+It doesn't glow.
+
+7
+00:00:18,802 --> 00:00:19,823
+It isn't feeding.
+
+8
+00:00:19,823 --> 00:00:23,484
+It just sits in the dark, with a small dead star circling it.
+
+9
+00:00:23,984 --> 00:00:26,770
+So what if a black hole was much closer than that?
+
+10
+00:00:26,770 --> 00:00:28,163
+What if it was next door?
+
+11
+00:00:34,300 --> 00:00:37,172
+First, how do you find something that gives off no light?
+
+12
+00:00:37,672 --> 00:00:44,885
+ESA's Gaia spacecraft spent years measuring the positions of stars with extraordinary precision.
+
+13
+00:00:44,885 --> 00:00:48,040
+Its new catalogue, released on December 2,
+
+14
+00:00:48,040 --> 00:00:51,722
+covers about 2.8 billion stars and other objects.
+
+15
+00:00:52,222 --> 00:00:54,934
+Most stars drift across the sky in smooth paths.
+
+16
+00:00:54,934 --> 00:00:58,438
+But some trace little loops, as if they're orbiting something.
+
+17
+00:00:58,438 --> 00:01:02,676
+And when astronomers look at the middle of the loop, there's nothing there.
+
+18
+00:01:03,176 --> 00:01:04,677
+Nothing visible, anyway.
+
+19
+00:01:04,677 --> 00:01:08,931
+From the size of the loop, and how long the star takes to go around,
+
+20
+00:01:08,931 --> 00:01:12,184
+you can work out how heavy its invisible partner is.
+
+21
+00:01:12,184 --> 00:01:16,500
+If it's several times the mass of the Sun, and it gives off no light,
+
+22
+00:01:16,500 --> 00:01:18,815
+the best explanation is a black hole.
+
+23
+00:01:19,315 --> 00:01:23,210
+That's how Gaia has now found 26 dormant black holes.
+
+24
+00:01:23,210 --> 00:01:24,607
+23 of them are new.
+
+25
+00:01:24,607 --> 00:01:27,767
+One has about 37 times the mass of the Sun,
+
+26
+00:01:27,767 --> 00:01:31,515
+the heaviest sleeping black hole of its kind known.
+
+27
+00:01:32,015 --> 00:01:36,514
+And the closest one, Gaia BH21, has a white dwarf for a partner.
+
+28
+00:01:36,514 --> 00:01:39,115
+That's the burned-out core of a star.
+
+29
+00:01:39,115 --> 00:01:43,825
+ESA says it's the first black hole confirmed to be paired with one.
+
+30
+00:01:44,325 --> 00:01:45,460
+One more thing.
+
+31
+00:01:45,460 --> 00:01:50,380
+The next day, a separate study claimed an even closer black hole,
+
+32
+00:01:50,380 --> 00:01:52,424
+about 420 light-years away.
+
+33
+00:01:52,424 --> 00:01:54,922
+It hasn't been peer-reviewed yet.
+
+34
+00:01:54,922 --> 00:01:57,495
+So for now, BH21 holds the record.
+
+35
+00:02:00,233 --> 00:02:01,675
+So let's borrow it.
+
+36
+00:02:01,675 --> 00:02:04,178
+Our black hole is a copy of BH21:
+
+37
+00:02:04,178 --> 00:02:06,910
+about ten times the mass of the Sun.
+
+38
+00:02:06,910 --> 00:02:08,048
+But no partner.
+
+39
+00:02:08,048 --> 00:02:10,096
+Just the black hole, alone.
+
+40
+00:02:10,596 --> 00:02:15,847
+Its event horizon, the point of no return, would be about 60 kilometres across.
+
+41
+00:02:15,847 --> 00:02:21,297
+Ten Suns of mass, squeezed into something you could drive across in under an hour.
+
+42
+00:02:21,797 --> 00:02:22,825
+Rule number one:
+
+43
+00:02:22,825 --> 00:02:24,301
+black holes don't suck.
+
+44
+00:02:24,301 --> 00:02:28,667
+From far away, a black hole pulls just like a star of the same mass.
+
+45
+00:02:28,667 --> 00:02:33,290
+NASA says that if you swapped the Sun for a black hole of the same mass,
+
+46
+00:02:33,290 --> 00:02:35,794
+the planets would stay in their orbits.
+
+47
+00:02:36,294 --> 00:02:38,633
+The danger only starts when you get close.
+
+48
+00:02:39,133 --> 00:02:40,168
+Rule number two:
+
+49
+00:02:40,168 --> 00:02:41,267
+you can't see it.
+
+50
+00:02:41,267 --> 00:02:42,431
+No glow, no light.
+
+51
+00:02:42,431 --> 00:02:47,991
+Scientists estimate there could be around a hundred million black holes in our galaxy,
+
+52
+00:02:47,991 --> 00:02:50,383
+and almost all of them are invisible.
+
+53
+00:02:50,883 --> 00:02:55,859
+After astronomers spotted a lone black hole drifting through space in 2022,
+
+54
+00:02:55,859 --> 00:03:00,967
+they estimated that the nearest lone one might be as close as 80 light-years.
+
+55
+00:03:00,967 --> 00:03:03,554
+If it's there, nobody has found it yet.
+
+56
+00:03:06,300 --> 00:03:07,694
+Let's bring it in.
+
+57
+00:03:07,694 --> 00:03:08,391
+Step one:
+
+58
+00:03:08,391 --> 00:03:11,411
+from 650 light-years away, to just one.
+
+59
+00:03:11,911 --> 00:03:13,831
+That's still enormously far.
+
+60
+00:03:13,831 --> 00:03:17,535
+About 63,000 times the distance from Earth to the Sun.
+
+61
+00:03:17,535 --> 00:03:20,072
+Light takes a whole year to cross it.
+
+62
+00:03:20,572 --> 00:03:22,571
+And Earth would feel almost nothing.
+
+63
+00:03:22,571 --> 00:03:23,571
+By our rough math,
+
+64
+00:03:23,571 --> 00:03:28,292
+the black hole's pull on Earth would be about two and a half billionths of the Sun's.
+
+65
+00:03:28,792 --> 00:03:31,613
+Something like this has happened before.
+
+66
+00:03:31,613 --> 00:03:36,126
+About 70,000 years ago, a small, dim star, called Scholz's star,
+
+67
+00:03:36,126 --> 00:03:39,088
+passed about 0.8 light-years from the Sun.
+
+68
+00:03:39,088 --> 00:03:42,191
+Early humans were already walking the Earth.
+
+69
+00:03:42,691 --> 00:03:50,094
+Astronomers at the University of Rochester worked out that it probably passed through the outer edge of the Oort cloud,
+
+70
+00:03:50,094 --> 00:03:53,391
+the vast shell of icy bodies around our Solar System.
+
+71
+00:03:53,391 --> 00:03:55,133
+It likely had little effect.
+
+72
+00:03:55,133 --> 00:03:57,310
+Nobody on Earth would have noticed.
+
+73
+00:03:57,810 --> 00:04:00,911
+Our black hole, at one light-year, would be just as quiet.
+
+74
+00:04:00,911 --> 00:04:02,354
+You couldn't see it either.
+
+75
+00:04:02,854 --> 00:04:04,943
+But astronomers could find it.
+
+76
+00:04:04,943 --> 00:04:08,564
+When a black hole passes in front of a distant star,
+
+77
+00:04:08,564 --> 00:04:11,836
+its gravity bends the star's light like a lens,
+
+78
+00:04:11,836 --> 00:04:13,995
+and the star seems to brighten.
+
+79
+00:04:13,995 --> 00:04:18,729
+In 2022, the Hubble team used this trick to find a lone dark object,
+
+80
+00:04:18,729 --> 00:04:22,559
+very likely a black hole, about 5,000 light-years away.
+
+81
+00:04:22,559 --> 00:04:25,553
+The star behind it brightened for 270 days.
+
+82
+00:04:28,300 --> 00:04:30,272
+Before we go deeper, a quick ask:
+
+83
+00:04:30,272 --> 00:04:33,140
+if you're enjoying this, tap like and subscribe.
+
+84
+00:04:33,140 --> 00:04:34,993
+It genuinely helps the channel.
+
+85
+00:04:35,493 --> 00:04:36,045
+Step two.
+
+86
+00:04:36,045 --> 00:04:39,051
+The black hole drifts into the Oort cloud itself,
+
+87
+00:04:39,051 --> 00:04:41,627
+thousands of times farther out than Earth.
+
+88
+00:04:42,127 --> 00:04:45,567
+Stars near us move at tens of kilometres per second.
+
+89
+00:04:45,567 --> 00:04:48,677
+At 30 kilometres per second, by our rough math,
+
+90
+00:04:48,677 --> 00:04:51,918
+crossing one light-year takes about 10,000 years.
+
+91
+00:04:51,918 --> 00:04:52,977
+So this is slow.
+
+92
+00:04:53,477 --> 00:04:56,526
+As it moves, it tugs on icy bodies out there.
+
+93
+00:04:56,526 --> 00:05:00,592
+NASA says there may be billions, or even trillions, of them.
+
+94
+00:05:00,592 --> 00:05:03,506
+Some get flung out into interstellar space.
+
+95
+00:05:03,506 --> 00:05:06,826
+Others get nudged onto long falls toward the Sun.
+
+96
+00:05:07,326 --> 00:05:09,409
+This kind of thing is coming.
+
+97
+00:05:09,409 --> 00:05:11,347
+In about 1.3 million years,
+
+98
+00:05:11,347 --> 00:05:15,512
+a star called Gliese 710 will pass through the Oort cloud.
+
+99
+00:05:15,512 --> 00:05:21,760
+ESA's Gaia data suggests it will come within about 16,000 times the Earth-Sun distance,
+
+100
+00:05:21,760 --> 00:05:24,776
+and could send a shower of comets our way.
+
+101
+00:05:25,276 --> 00:05:29,051
+Our black hole would do the same, with ten times the mass of the Sun.
+
+102
+00:05:29,051 --> 00:05:30,692
+And you still wouldn't see it.
+
+103
+00:05:33,433 --> 00:05:34,157
+Step three.
+
+104
+00:05:34,157 --> 00:05:38,829
+The black hole keeps coming, to about 100 times the Earth-Sun distance.
+
+105
+00:05:38,829 --> 00:05:42,447
+That's a little over three times as far out as Neptune.
+
+106
+00:05:42,947 --> 00:05:44,429
+Now the planets notice.
+
+107
+00:05:44,429 --> 00:05:46,555
+By our rough math, at that range,
+
+108
+00:05:46,555 --> 00:05:49,905
+it pulls on Neptune roughly as hard as the Sun does.
+
+109
+00:05:50,405 --> 00:05:54,771
+Neptune's neat, nearly circular orbit would get stretched and tilted.
+
+110
+00:05:54,771 --> 00:05:55,593
+Uranus's too.
+
+111
+00:05:55,593 --> 00:05:58,946
+The outer Solar System would never be quite the same.
+
+112
+00:05:59,446 --> 00:06:01,953
+Even far gentler encounters matter.
+
+113
+00:06:01,953 --> 00:06:02,527
+In 2024,
+
+114
+00:06:02,527 --> 00:06:09,045
+astronomers Nathan Kaib and Sean Raymond showed that stars passing far outside the planets,
+
+115
+00:06:09,045 --> 00:06:12,913
+including a Sun-like star about 2.8 million years ago,
+
+116
+00:06:12,913 --> 00:06:17,283
+make it harder to reconstruct Earth's orbit, and its climate,
+
+117
+00:06:17,283 --> 00:06:19,790
+more than fifty million years back.
+
+118
+00:06:20,290 --> 00:06:24,152
+Those stars stayed thousands of times farther out than Earth.
+
+119
+00:06:24,152 --> 00:06:26,938
+Ours is at a hundred, with ten Suns of mass.
+
+120
+00:06:29,700 --> 00:06:30,338
+Step four.
+
+121
+00:06:30,338 --> 00:06:35,439
+The black hole sails into the inner Solar System, as close as the asteroid belt.
+
+122
+00:06:35,939 --> 00:06:39,860
+At about three times the Earth-Sun distance, by our rough math,
+
+123
+00:06:39,860 --> 00:06:42,474
+it pulls on Earth as hard as the Sun does.
+
+124
+00:06:42,474 --> 00:06:46,644
+Now there are two masters, and the black hole is ten times heavier.
+
+125
+00:06:47,144 --> 00:06:49,739
+What happens next depends on its exact path.
+
+126
+00:06:49,739 --> 00:06:52,865
+Earth's orbit could be stretched into a long ellipse.
+
+127
+00:06:52,865 --> 00:06:56,168
+Earth could be flung out of the Solar System altogether.
+
+128
+00:06:56,168 --> 00:07:00,828
+Or it could be captured, and end up circling the black hole instead of the Sun.
+
+129
+00:07:01,328 --> 00:07:02,753
+And what would you see?
+
+130
+00:07:02,753 --> 00:07:03,807
+Not a black ball.
+
+131
+00:07:03,807 --> 00:07:06,781
+A small patch of sky where the stars look wrong.
+
+132
+00:07:06,781 --> 00:07:09,135
+Stars behind it get smeared into arcs,
+
+133
+00:07:09,135 --> 00:07:13,287
+and sometimes into a ring of light, as their light bends around it.
+
+134
+00:07:13,787 --> 00:07:14,887
+Here's a surprise.
+
+135
+00:07:14,887 --> 00:07:18,005
+The tides it raised on Earth would be fairly small.
+
+136
+00:07:18,005 --> 00:07:21,122
+By our rough math, about a third of the Sun's tide.
+
+137
+00:07:21,122 --> 00:07:24,240
+It's the orbits that would get you, not the oceans.
+
+138
+00:07:27,000 --> 00:07:27,522
+Step five.
+
+139
+00:07:27,522 --> 00:07:29,191
+What if you went right up to it?
+
+140
+00:07:29,691 --> 00:07:32,118
+Gravity gets stronger the closer you are.
+
+141
+00:07:32,118 --> 00:07:36,262
+So if you fall feet first, your feet are pulled harder than your head.
+
+142
+00:07:36,262 --> 00:07:39,933
+Scientists really do call what happens next spaghettification.
+
+143
+00:07:40,433 --> 00:07:43,148
+By our rough math, about 1,000 kilometres out,
+
+144
+00:07:43,148 --> 00:07:49,817
+the difference between the pull on your feet and on your head would already be hundreds of times Earth's gravity.
+
+145
+00:07:49,817 --> 00:07:54,185
+You'd be stretched apart long before you reached the 60-kilometre horizon.
+
+146
+00:07:54,685 --> 00:07:57,973
+Strangely, bigger black holes are gentler at the edge.
+
+147
+00:07:57,973 --> 00:08:00,712
+At the giant one in the middle of our galaxy,
+
+148
+00:08:00,712 --> 00:08:03,452
+about four million times the mass of the Sun,
+
+149
+00:08:03,452 --> 00:08:06,983
+you could cross the horizon before the stretching got bad.
+
+150
+00:08:06,983 --> 00:08:09,114
+You just could never come back out.
+
+151
+00:08:09,967 --> 00:08:11,198
+But here's the twist.
+
+152
+00:08:11,198 --> 00:08:14,600
+The black hole next door might not be hypothetical at all.
+
+153
+00:08:15,100 --> 00:08:20,796
+Far beyond Neptune, a handful of small icy worlds have strangely lined-up orbits.
+
+154
+00:08:20,796 --> 00:08:21,359
+In 2016,
+
+155
+00:08:21,359 --> 00:08:26,775
+astronomers Konstantin Batygin and Mike Brown suggested that a hidden planet,
+
+156
+00:08:26,775 --> 00:08:30,643
+several times the mass of Earth, might be herding them.
+
+157
+00:08:30,643 --> 00:08:32,542
+They called it Planet Nine.
+
+158
+00:08:33,042 --> 00:08:34,472
+Nobody has found it.
+
+159
+00:08:34,472 --> 00:08:39,835
+So in 2020, physicists Jakub Scholtz and James Unwin asked a wild question.
+
+160
+00:08:39,835 --> 00:08:42,338
+What if Planet Nine isn't a planet?
+
+161
+00:08:42,338 --> 00:08:47,416
+What if it's a tiny black hole, left over from the very early universe?
+
+162
+00:08:47,916 --> 00:08:49,837
+With the mass of several Earths,
+
+163
+00:08:49,837 --> 00:08:53,319
+its event horizon would be about the size of a grapefruit.
+
+164
+00:08:53,319 --> 00:08:55,481
+That's why telescopes could miss it.
+
+165
+00:08:55,981 --> 00:08:58,122
+To be clear, this is a long shot.
+
+166
+00:08:58,122 --> 00:09:00,069
+The authors say so themselves.
+
+167
+00:09:00,069 --> 00:09:03,185
+Black holes like that have never been confirmed,
+
+168
+00:09:03,185 --> 00:09:05,586
+and Planet Nine may not exist at all.
+
+169
+00:09:05,586 --> 00:09:08,376
+New telescopes, like the Rubin Observatory,
+
+170
+00:09:08,376 --> 00:09:11,427
+are searching the outer Solar System right now.
+
+171
+00:09:11,927 --> 00:09:17,008
+But if it is out there, the closest black hole wouldn't be 650 light-years away.
+
+172
+00:09:17,008 --> 00:09:19,104
+It would be orbiting our own Sun.
+
+173
+00:09:19,967 --> 00:09:23,769
+So a black hole next door would be dark, quiet, and patient.
+
+174
+00:09:23,769 --> 00:09:26,367
+From far away, it's no worse than a star.
+
+175
+00:09:26,367 --> 00:09:29,853
+Up close, it rewrites orbits, and then everything else.
+
+176
+00:09:30,353 --> 00:09:35,608
+And Gaia BH21, 650 light-years away, is only close by galaxy standards.
+
+177
+00:09:35,608 --> 00:09:40,048
+Would you want to know if there's a black hole past Neptune?
+
+178
+00:09:40,048 --> 00:09:41,825
+Tell me in the comments.
