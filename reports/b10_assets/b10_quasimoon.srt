@@ -1,0 +1,675 @@
+1
+00:00:00,300 --> 00:00:01,135
+On December 5,
+
+2
+00:00:01,135 --> 00:00:06,684
+a spacecraft touched a rock that has been following Earth around the Sun for about a century.
+
+3
+00:00:07,184 --> 00:00:08,791
+It's called Kamoʻoalewa.
+
+4
+00:00:08,791 --> 00:00:14,146
+It's Earth's quasi-moon, and China's Tianwen-2 probe just grabbed a piece of it.
+
+5
+00:00:14,646 --> 00:00:16,907
+It's only about 20 metres across.
+
+6
+00:00:16,907 --> 00:00:19,030
+It spins once every 28 minutes.
+
+7
+00:00:19,030 --> 00:00:23,483
+And some scientists think it's a broken-off chip of our own Moon.
+
+8
+00:00:23,983 --> 00:00:25,304
+So what if you went there?
+
+9
+00:00:25,304 --> 00:00:27,337
+What if you stood on Earth's quasi-moon?
+
+10
+00:00:33,500 --> 00:00:35,211
+First, what actually happened.
+
+11
+00:00:35,711 --> 00:00:41,279
+Tianwen-2 launched in May 2025, and reached Kamoʻoalewa this summer,
+
+12
+00:00:41,279 --> 00:00:43,818
+after a trip of about 400 days.
+
+13
+00:00:44,318 --> 00:00:48,229
+On December 5, Beijing time, it came down to the surface.
+
+14
+00:00:48,229 --> 00:00:51,454
+China's space agency says it collected samples,
+
+15
+00:00:51,454 --> 00:00:56,394
+using brushes and bursts of gas to kick loose material into a collector.
+
+16
+00:00:56,394 --> 00:00:58,247
+Then it climbed away again.
+
+17
+00:00:58,247 --> 00:01:01,060
+A camera on board filmed the whole thing.
+
+18
+00:01:01,560 --> 00:01:06,145
+Japan and the United States have brought home asteroid samples before.
+
+19
+00:01:06,145 --> 00:01:11,451
+But China's space agency says this is the smallest world anyone has ever sampled.
+
+20
+00:01:11,451 --> 00:01:15,512
+And no spacecraft had ever touched one of Earth's quasi-moons.
+
+21
+00:01:16,012 --> 00:01:18,647
+What we don't know yet is how much it collected.
+
+22
+00:01:18,647 --> 00:01:19,910
+Officials haven't said.
+
+23
+00:01:20,410 --> 00:01:22,571
+The probe stays until April.
+
+24
+00:01:22,571 --> 00:01:28,052
+Then it heads home, and drops its sample capsule to Earth late in 2027.
+
+25
+00:01:28,052 --> 00:01:28,901
+After that,
+
+26
+00:01:28,901 --> 00:01:34,536
+the main spacecraft flies on to a comet-like object in the asteroid belt,
+
+27
+00:01:34,536 --> 00:01:35,462
+called 311P.
+
+28
+00:01:38,200 --> 00:01:39,791
+So what is a quasi-moon?
+
+29
+00:01:39,791 --> 00:01:41,382
+Here's the strange part.
+
+30
+00:01:41,382 --> 00:01:43,967
+Kamoʻoalewa doesn't orbit Earth at all.
+
+31
+00:01:44,467 --> 00:01:48,597
+It orbits the Sun, and its year is almost exactly as long as ours.
+
+32
+00:01:49,097 --> 00:01:53,140
+For about half of each year, it's a little closer to the Sun than we are,
+
+33
+00:01:53,140 --> 00:01:54,137
+so it pulls ahead.
+
+34
+00:01:54,137 --> 00:01:57,793
+For the other half, it's a little farther out, so it falls behind.
+
+35
+00:01:58,293 --> 00:02:02,661
+Seen from Earth, that makes it trace a lazy loop around us, once a year.
+
+36
+00:02:02,661 --> 00:02:06,058
+Like a dancer circling a partner, without ever touching.
+
+37
+00:02:06,558 --> 00:02:11,350
+NASA says it never comes closer than about 38 times the Moon's distance,
+
+38
+00:02:11,350 --> 00:02:13,613
+or wanders farther than about 100.
+
+39
+00:02:13,613 --> 00:02:18,405
+When the sample was taken, it was roughly 20 million kilometres from us.
+
+40
+00:02:18,905 --> 00:02:22,894
+Calculations suggest it has been dancing with us for about a century,
+
+41
+00:02:22,894 --> 00:02:25,437
+and it should keep it up for centuries more.
+
+42
+00:02:25,937 --> 00:02:30,852
+It was discovered in April 2016, by the Pan-STARRS telescope in Hawaii.
+
+43
+00:02:31,352 --> 00:02:32,633
+Even its name fits.
+
+44
+00:02:32,633 --> 00:02:34,722
+It comes from a Hawaiian chant,
+
+45
+00:02:34,722 --> 00:02:38,228
+and it refers to a celestial object that oscillates,
+
+46
+00:02:38,228 --> 00:02:39,913
+like its path in our sky.
+
+47
+00:02:42,667 --> 00:02:43,703
+Now the what-if.
+
+48
+00:02:43,703 --> 00:02:47,008
+You arrive in a spacesuit, right next to Tianwen-2.
+
+49
+00:02:47,008 --> 00:02:47,656
+The rules:
+
+50
+00:02:47,656 --> 00:02:51,673
+real physics, the newest measurements, and our own rough math.
+
+51
+00:02:52,173 --> 00:02:54,492
+And the newest measurements shrank it.
+
+52
+00:02:54,492 --> 00:02:55,164
+From Earth,
+
+53
+00:02:55,164 --> 00:02:59,742
+telescopes had suggested it was somewhere between 40 and 100 metres across.
+
+54
+00:03:00,242 --> 00:03:04,197
+The spacecraft's first close-up picture suggested about 20.
+
+55
+00:03:04,197 --> 00:03:07,080
+The Webb Space Telescope measured about 18,
+
+56
+00:03:07,080 --> 00:03:09,828
+and its light suggests a stretched shape,
+
+57
+00:03:09,828 --> 00:03:12,443
+maybe 1.5 times longer than it is wide.
+
+58
+00:03:12,943 --> 00:03:17,156
+So picture a rock roughly as long as a tennis court, floating in the dark.
+
+59
+00:03:17,656 --> 00:03:21,879
+For our math, we'll call it 20 metres wide, made of solid rock,
+
+60
+00:03:21,879 --> 00:03:24,494
+two and a half times as dense as water.
+
+61
+00:03:24,494 --> 00:03:27,444
+That gives it a mass of about 10,000 tonnes.
+
+62
+00:03:27,444 --> 00:03:29,791
+About the same as the Eiffel Tower.
+
+63
+00:03:32,533 --> 00:03:33,090
+Step one:
+
+64
+00:03:33,090 --> 00:03:33,709
+touchdown.
+
+65
+00:03:33,709 --> 00:03:36,554
+Mission control sends you to one of the poles.
+
+66
+00:03:36,554 --> 00:03:37,791
+You'll see why soon.
+
+67
+00:03:38,291 --> 00:03:42,370
+By our rough math, the pull of gravity here is less than a millionth of Earth's.
+
+68
+00:03:42,870 --> 00:03:46,968
+On the Moon, you'd still weigh about a sixth of what you weigh at home.
+
+69
+00:03:46,968 --> 00:03:49,334
+Here, if you weigh 70 kilograms on Earth,
+
+70
+00:03:49,334 --> 00:03:52,796
+you'd weigh about as much as two grains of rice do on Earth.
+
+71
+00:03:53,296 --> 00:03:55,530
+Let go of a glove at shoulder height,
+
+72
+00:03:55,530 --> 00:03:59,634
+and it drifts down so slowly that it takes about 11 minutes to land.
+
+73
+00:04:02,400 --> 00:04:02,951
+Step two:
+
+74
+00:04:02,951 --> 00:04:04,420
+you want to look around.
+
+75
+00:04:04,420 --> 00:04:05,032
+Carefully.
+
+76
+00:04:05,532 --> 00:04:09,546
+Escape speed is how fast you need to go to leave a world for good.
+
+77
+00:04:09,546 --> 00:04:12,344
+On Earth, it's about 11 kilometres per second.
+
+78
+00:04:12,844 --> 00:04:16,866
+Here, by our rough math, it's just over one centimetre per second.
+
+79
+00:04:16,866 --> 00:04:19,304
+About a fingernail's width, each second.
+
+80
+00:04:19,804 --> 00:04:25,052
+A normal jump on Earth leaves the ground at around two and a half metres per second.
+
+81
+00:04:25,052 --> 00:04:27,676
+Here, that's about 200 times escape speed.
+
+82
+00:04:28,176 --> 00:04:29,727
+You wouldn't come back down.
+
+83
+00:04:29,727 --> 00:04:33,660
+You'd drift away into your own orbit around the Sun, close to the rock,
+
+84
+00:04:33,660 --> 00:04:35,211
+but never touching it again.
+
+85
+00:04:35,711 --> 00:04:37,796
+This has happened to a robot.
+
+86
+00:04:37,796 --> 00:04:38,371
+In 2005,
+
+87
+00:04:38,371 --> 00:04:45,559
+Japan's Hayabusa spacecraft released a tiny hopping lander called MINERVA near the asteroid Itokawa.
+
+88
+00:04:45,559 --> 00:04:50,950
+It was let go too high, and it's believed it simply floated off into space.
+
+89
+00:04:51,450 --> 00:04:56,072
+And Itokawa is more than 500 metres long, far bigger than your rock.
+
+90
+00:04:56,072 --> 00:04:58,656
+So you move like a climber on a cliff:
+
+91
+00:04:58,656 --> 00:05:00,559
+always one hand on the rock.
+
+92
+00:05:01,059 --> 00:05:03,199
+Before the next step, a quick favour:
+
+93
+00:05:03,199 --> 00:05:06,264
+if you're enjoying this trip, tap like and subscribe.
+
+94
+00:05:06,264 --> 00:05:07,883
+It really helps the channel.
+
+95
+00:05:10,633 --> 00:05:11,478
+Step three:
+
+96
+00:05:11,478 --> 00:05:12,169
+the spin.
+
+97
+00:05:12,169 --> 00:05:15,700
+Kamoʻoalewa turns once about every 28 minutes.
+
+98
+00:05:16,200 --> 00:05:23,020
+Bigger asteroids that are loose piles of rubble can't spin faster than about once every 2.2 hours,
+
+99
+00:05:23,020 --> 00:05:24,412
+or they'd fly apart.
+
+100
+00:05:24,412 --> 00:05:27,544
+So this one is probably a single solid chunk,
+
+101
+00:05:27,544 --> 00:05:31,441
+or held together by something stronger than its gravity.
+
+102
+00:05:31,941 --> 00:05:33,983
+Now do the math at its equator.
+
+103
+00:05:33,983 --> 00:05:38,856
+Just from the spin, you'd be moving at almost four centimetres per second.
+
+104
+00:05:38,856 --> 00:05:41,095
+That's about 3 times escape speed.
+
+105
+00:05:41,595 --> 00:05:46,543
+And the outward fling from the spin would be about 20 times stronger than the rock's gravity.
+
+106
+00:05:47,043 --> 00:05:49,780
+So at the equator, nothing loose stays put.
+
+107
+00:05:49,780 --> 00:05:51,498
+Dust, pebbles, gloves, you.
+
+108
+00:05:51,498 --> 00:05:54,044
+Let go, and you're flung off into space.
+
+109
+00:05:54,544 --> 00:05:56,684
+Only near the poles does gravity win.
+
+110
+00:05:56,684 --> 00:05:58,477
+That's why we landed you there.
+
+111
+00:05:58,977 --> 00:06:03,636
+The real rock isn't a perfect ball, so the numbers change from place to place.
+
+112
+00:06:03,636 --> 00:06:05,787
+And it makes the probe's job harder:
+
+113
+00:06:05,787 --> 00:06:09,370
+it had to match that spin before it could touch the surface.
+
+114
+00:06:12,133 --> 00:06:12,736
+Step four:
+
+115
+00:06:12,736 --> 00:06:14,242
+you stay for a whole day.
+
+116
+00:06:14,242 --> 00:06:15,387
+It won't take long.
+
+117
+00:06:15,887 --> 00:06:21,705
+Anywhere the Sun rises and sets here, sunrise to sunrise takes about 28 minutes.
+
+118
+00:06:21,705 --> 00:06:25,777
+Sleep for eight hours, and you'd miss about 17 sunrises.
+
+119
+00:06:26,277 --> 00:06:28,033
+The horizon is right there.
+
+120
+00:06:28,033 --> 00:06:30,893
+On a ball 20 metres wide, by our rough math,
+
+121
+00:06:30,893 --> 00:06:34,793
+you'd see only about 6 metres before the ground curves away.
+
+122
+00:06:35,293 --> 00:06:39,316
+There's no air, so the sky stays black, even in full sunlight.
+
+123
+00:06:39,316 --> 00:06:43,210
+And the stars wheel overhead fast enough to watch them move.
+
+124
+00:06:43,210 --> 00:06:45,156
+About 13 degrees every minute.
+
+125
+00:06:45,656 --> 00:06:48,373
+With no air, nothing shields the ground.
+
+126
+00:06:48,373 --> 00:06:53,059
+The solar wind and tiny impacts slowly change the colour of the rock.
+
+127
+00:06:53,059 --> 00:06:55,504
+Scientists call it space weathering,
+
+128
+00:06:55,504 --> 00:06:59,103
+and it's one reason this rock is so hard to identify.
+
+129
+00:07:01,867 --> 00:07:02,527
+Step five:
+
+130
+00:07:02,527 --> 00:07:03,451
+look for home.
+
+131
+00:07:03,951 --> 00:07:07,225
+Earth is out there, about 20 million kilometres away.
+
+132
+00:07:07,225 --> 00:07:10,684
+That's around 50 times farther than the Moon is from us.
+
+133
+00:07:11,184 --> 00:07:12,270
+By our rough math,
+
+134
+00:07:12,270 --> 00:07:16,798
+Earth would look about 14 times narrower than the full Moon does from home.
+
+135
+00:07:16,798 --> 00:07:18,670
+Just a bright blue-white point.
+
+136
+00:07:19,170 --> 00:07:22,734
+And beside it, about two Moon-widths away, a fainter grey dot:
+
+137
+00:07:22,734 --> 00:07:23,252
+the Moon.
+
+138
+00:07:23,752 --> 00:07:28,087
+The Sun, though, would look just about the same size as it does at home.
+
+139
+00:07:28,087 --> 00:07:31,338
+You're circling it at almost exactly Earth's distance.
+
+140
+00:07:31,338 --> 00:07:33,687
+That's the whole point of a quasi-moon.
+
+141
+00:07:34,187 --> 00:07:36,285
+Back on Earth, nobody can see you.
+
+142
+00:07:36,285 --> 00:07:42,272
+Your rock is so small and faint that big telescopes can only study it for a few weeks each April.
+
+143
+00:07:43,133 --> 00:07:44,234
+But here's the twist.
+
+144
+00:07:44,234 --> 00:07:47,118
+The rock under your boots might be a piece of the Moon.
+
+145
+00:07:47,618 --> 00:07:48,149
+In 2021,
+
+146
+00:07:48,149 --> 00:07:53,658
+a team at the University of Arizona measured the colours of its reflected sunlight.
+
+147
+00:07:53,658 --> 00:07:56,910
+It didn't match any near-Earth asteroid they had.
+
+148
+00:07:56,910 --> 00:08:01,357
+It matched weathered Moon rock brought back by the Apollo missions.
+
+149
+00:08:01,857 --> 00:08:06,410
+In 2024, a team led by Yifei Jiao suggested a launch site:
+
+150
+00:08:06,410 --> 00:08:10,179
+Giordano Bruno, a crater on the Moon's far side,
+
+151
+00:08:10,179 --> 00:08:14,653
+about 22 kilometres wide and roughly 4 million years old.
+
+152
+00:08:15,153 --> 00:08:15,750
+The idea:
+
+153
+00:08:15,750 --> 00:08:21,249
+an impact blasted a chunk off the Moon, and it ended up in an orbit just like ours.
+
+154
+00:08:21,749 --> 00:08:23,886
+But this year, the story wobbled.
+
+155
+00:08:23,886 --> 00:08:29,067
+The Webb telescope found it reflects far more light than Moon rock usually does,
+
+156
+00:08:29,067 --> 00:08:32,953
+and that its colours look more like a common stony asteroid.
+
+157
+00:08:32,953 --> 00:08:37,356
+Another team argued it matches a well-known kind of stony meteorite.
+
+158
+00:08:37,856 --> 00:08:38,968
+So which is it?
+
+159
+00:08:38,968 --> 00:08:40,229
+Nobody knows yet.
+
+160
+00:08:40,229 --> 00:08:44,677
+The answer is sealed in that capsule, due home late in 2027.
+
+161
+00:08:45,177 --> 00:08:46,543
+And if it is Moon rock,
+
+162
+00:08:46,543 --> 00:08:51,174
+then standing on Earth's quasi-moon means standing on a piece of our own Moon,
+
+163
+00:08:51,174 --> 00:08:54,261
+knocked loose and still following us around the Sun.
+
+164
+00:08:55,100 --> 00:09:00,319
+So standing on Earth's quasi-moon means weighing as much as two grains of rice,
+
+165
+00:09:00,319 --> 00:09:03,160
+holding on so the spin can't throw you off,
+
+166
+00:09:03,160 --> 00:09:05,340
+and sleeping through 17 sunrises.
+
+167
+00:09:05,840 --> 00:09:07,847
+Moon chip, or ordinary asteroid?
+
+168
+00:09:07,847 --> 00:09:08,851
+What's your bet?
+
+169
+00:09:08,851 --> 00:09:10,356
+Tell me in the comments.

@@ -112,6 +112,19 @@ PRESETS = {
     "bh9_gravity": dict(chords=[[42, 49, 54, 61], [38, 45, 52, 57], [40, 47, 54, 59], [37, 44, 51, 56]], bar=9.0, step=0.5625, bright=0.5),
     "bh9_gravity_s": dict(chords=[[42, 49, 54, 61], [38, 45, 52, 57], [40, 47, 54, 59], [37, 44, 51, 56]], bar=4.5, step=0.28125, bright=0.8),
     "bh9_frost_s": dict(chords=[[51, 58, 63, 65], [47, 54, 59, 66], [49, 56, 61, 63], [44, 51, 58, 63]], bar=4.4, step=0.22, bright=0.9),
+    # batch 10 tail (worker B): playful "wild kingdom" (Eb major/dorian, bouncy), teaser, and a twinkly "listening" ear Short (C# minor add9)
+    "tl10_wild": dict(chords=[[51, 58, 62, 67], [48, 55, 60, 65], [44, 51, 58, 63], [46, 53, 58, 62]], bar=6.8, step=0.425, bright=0.62),
+    "tl10_wild_s": dict(chords=[[51, 58, 62, 67], [48, 55, 60, 65], [44, 51, 58, 63], [46, 53, 58, 62]], bar=3.4, step=0.2125, bright=0.88),
+    "tl10_ears_s": dict(chords=[[49, 56, 63, 64], [45, 52, 59, 64], [47, 54, 61, 66], [44, 51, 58, 63]], bar=3.6, step=0.18, bright=0.95),
+    # batch 10 extras: solstice dusk (warm D major, suspended), first light (bright A lydian), abyss (low Bb minor), tide (airy G major)
+    "ex10_solstice_s": dict(chords=[[50, 57, 62, 64], [47, 54, 59, 62], [43, 50, 57, 62], [45, 52, 57, 61]], bar=4.6, step=0.2875, bright=0.8),
+    "ex10_firstlight_s": dict(chords=[[57, 64, 68, 75], [54, 61, 66, 73], [50, 57, 64, 69], [52, 59, 64, 71]], bar=3.8, step=0.2375, bright=0.95),
+    "ex10_abyss_s": dict(chords=[[46, 53, 58, 61], [42, 49, 54, 61], [44, 51, 56, 60], [41, 48, 53, 60]], bar=5.2, step=0.325, bright=0.6),
+    "ex10_tide_s": dict(chords=[[55, 62, 67, 71], [52, 59, 64, 67], [48, 55, 60, 64], [50, 57, 62, 66]], bar=4.0, step=0.25, bright=0.85),
+    # batch 10 quasi-moon (worker qm): dreamy "orbital dance" (E lydian, slow looping), teaser, and a bouncy low-g "hop" Short (F mixolydian)
+    "qm10_loop": dict(chords=[[52, 59, 63, 70], [49, 56, 61, 68], [45, 52, 59, 66], [47, 54, 61, 63]], bar=8.4, step=0.525, bright=0.55),
+    "qm10_loop_s": dict(chords=[[52, 59, 63, 70], [49, 56, 61, 68], [45, 52, 59, 66], [47, 54, 61, 63]], bar=4.2, step=0.2625, bright=0.85),
+    "qm10_hop_s": dict(chords=[[53, 60, 65, 69], [51, 58, 63, 67], [48, 55, 60, 65], [46, 53, 58, 62]], bar=3.2, step=0.16, bright=0.95),
 }
 PRESET_FOR = {"long": "space", "short_sun": "short", "short_sleep": "sleep",
               "b2_trees": "forest", "b2_asteroid": "space", "b2_med": "sea",

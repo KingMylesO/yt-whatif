@@ -42,6 +42,10 @@
 - What If a Black Hole Was Next Door? (long; Gaia DR4 / Gaia BH21, ESA 2 Dec 2026) — Shorts: We Just Found the Closest Black Hole; What If the Sun Became a Black Hole?; Life's Ingredients, Found in an Asteroid (Bennu phosphoesters, Nature 2 Dec 2026); What If El Niño Never Ended? (WMO record El Niño, 3 Dec 2026)
 - What If You Had a Tardigrade's Superpowers? (long; Köhler lab, Nature 2 Dec 2026; owner's backlog) — Shorts: What If You Could Survive Being Dried Out?; Are There Tardigrades on the Moon? (Beresheet / Kent gun study); What If Europa's Hidden Ocean Is Alive? (Europa Clipper Earth flyby, 3 Dec 2026); What If You Lived at the Peak of the Ice Age? (Ice Age genomes, Nature 2 Dec 2026)
 
+## Batch 10 (2026-12-21, Monday) — all 10 uploaded Unlisted with the channel's own uploader on 2026-12-21 (~11:45 WAT)
+- What If You Stood on Earth's Quasi-Moon? (long; Tianwen-2 touchdown and first sample at Kamoʻoalewa, CNSA 5 Dec 2026) — Shorts: China Just Grabbed a Piece of Earth's Quasi-Moon; What If You Jumped on a Tiny Asteroid?; What If Earth Had No Tilt? (December solstice, 21 Dec 2026); NASA's New Telescope Just Showed 300 Million Stars (Roman first images, 7 Dec 2026); What If a Volcano Exploded 6 km Under the Sea? (Mariana Trench, Stern et al., Nov 2026)
+- What If Humans Kept Their Tails? (long; owner's backlog; Xia et al., Nature 2024) — Shorts: You Had a Tail Before You Were Born; What If You Could Swivel Your Ears Like a Cat? (Saarland ear-muscle studies); What If You Only Drank Seawater? (owner's backlog)
+
 ## The Crush Files
 - #1 What Your Brain Does When Your Crush Texts Back (Short, made 2026-11-20) — uploaded Unlisted 2026-11-21: https://www.youtube.com/shorts/T460l6IQHBI
 - #2 Why You Blush Around Your Crush (batch 07, 2026-11-27) — https://www.youtube.com/shorts/OjHkAsKYO3k
@@ -53,4 +57,4 @@
 # Backlog (owner's ideas, use first)
 Space: Earth stopped spinning · falling into Jupiter · a rogue planet enters the Solar System · ~~a moon with its own moon ("moonmoons")~~ (batch 07 Short) · Earth orbiting two suns · a day longer than a year, like Venus · Earth inside a nebula
 Earth: it never stopped raining · ~~every volcano erupted at once~~ (batch 07) · oceans twice as deep · every ant disappeared · a fast-spinning early Earth with few-hour days
-Human body: only drinking seawater · frozen and woken in 100 years · ~~blue copper-based blood like an octopus~~ (batch 08 Short) · ~~breathing with a bird's lungs~~ (batch 08) · humans kept their tails · ~~a tardigrade's survival tricks~~ (batch 09)
+Human body: ~~only drinking seawater~~ (batch 10 Short) · frozen and woken in 100 years · ~~blue copper-based blood like an octopus~~ (batch 08 Short) · ~~breathing with a bird's lungs~~ (batch 08) · ~~humans kept their tails~~ (batch 10) · ~~a tardigrade's survival tricks~~ (batch 09)
