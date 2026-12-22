@@ -75,7 +75,8 @@ if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     for k in ORDER: assert len(META[k]["title"]) <= (60 if not k.startswith("short") else 100), k
     open(f"{REPO}/scripts/{DATE}-batch-10.md", "w").write(script_doc())
-    json.dump({k: dict(title=META[k]["title"], description=description(k), tags=META[k]["tags"]) for k in ORDER},
+    json.dump({k: dict(title=META[k]["title"], description=description(k), tags=META[k]["tags"],
+                       **({"related": [META[k]["parent"]]} if META[k].get("parent") else {})) for k in ORDER},
               open(f"{OUT}/meta.json", "w"), indent=1, ensure_ascii=False)
     open(f"{OUT}/upload_sheet_batch10.txt", "w").write(upload_sheet())
     for k in ORDER: print(k, len(description(k).encode()), len(sources(k)), sum(len(t) for t in META[k]["tags"]))

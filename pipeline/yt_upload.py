@@ -15,19 +15,37 @@ uploads.json
      "privacy": "unlisted",             private | unlisted | public (default unlisted)
      "publish_at": null,                optional ISO 8601 UTC time; needs privacy "private"
      "thumbnail": "thumbnail_moon.png", optional; YouTube only accepts it on a phone-verified channel
-     "captions": "b6_moon.srt"},        optional English .srt
-    {"video_id": "r0up4k5dYH4",         a video already on YouTube: only its thumbnail and/or
-     "title": "What If the Moon ...?",  captions are added, nothing is re-uploaded. If a title is
-     "thumbnail": "thumbnail_moon.png",  given, YouTube's title must match it, as a guard against
-     "captions": "b5_moon.srt"}         a wrong id
+     "captions": "b6_moon.srt",         optional English .srt
+     "related": ["b6_orbit"],           optional; videos to link first: a file name (without .mp4)
+                                        of this queue, or a YouTube id. Shorts list their long-form.
+     "links": true},                    optional (default true); false = no links added
+    {"video_id": "r0up4k5dYH4",         a video already on YouTube: only its thumbnail, captions
+     "title": "What If the Moon ...?",  and/or links are added, nothing is re-uploaded. If a title
+     "thumbnail": "thumbnail_moon.png",  is given, YouTube's title must match it, as a guard
+     "captions": "b5_moon.srt",          against a wrong id. "links": true rewrites its live
+     "links": true}                     description with links (only when asked for)
 
   ]}
+
+Links to other videos (the channel is verified, 2026-12-22)
+  Before a new video goes up, its description gets links to the channel's own videos:
+  - 'Full story: "Title" on the channel.' (the Shorts' pointer to their long-form) becomes
+    'Full story: "Title": https://www.youtube.com/watch?v=ID' when that title is on the channel
+    or was uploaded earlier in this queue (long-forms go first, so Shorts can link to them);
+  - a "▶️ Watch next" list (3 for a long-form, 2 for a Short) goes in above the AI-voice line:
+    the "related" entries first, then the closest matches by tags and title words.
+  Only public videos, and videos of this same queue, are linked, so nothing unlisted on purpose
+  is exposed. If the description would go over 5,000 bytes, links are dropped until it fits.
+  YouTube links in descriptions are clickable on every channel; links to other sites (the
+  sources) become clickable once the channel has advanced features.
+  Not possible through the API (do them in YouTube Studio): end screens, cards, a Short's
+  "Related video", pinned comments and thumbnail A/B tests.
 
 Credentials come from YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN (made once with
 yt_auth.py). Results go to DIR/results.json. An entry that already has an id there is skipped,
 so running "upload" again only does what is missing.
 """
-import json, os, sys, time
+import json, os, re, sys, time
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
           "https://www.googleapis.com/auth/youtube.force-ssl"]
@@ -74,6 +92,9 @@ def make_manifest(out):
     for name, m in meta.items():
         v = dict(file=f"{name}.mp4", title=m["title"], description=m["description"],
                  tags=m.get("tags", []), privacy="unlisted")
+        related = list(m.get("related") or []) or ([m["parent"]] if m.get("parent") else [])
+        if related:
+            v["related"] = related
         thumb = f"thumbnail_{name.split('_')[1]}.png" if not name.startswith("short") else None
         if thumb and os.path.isfile(os.path.join(out, thumb)):
             v["thumbnail"] = thumb
@@ -88,8 +109,8 @@ def make_manifest(out):
 def problems(d, v):
     p = []
     if v.get("video_id"):
-        if not (v.get("thumbnail") or v.get("captions")):
-            p.append("an existing video needs a thumbnail or captions to add")
+        if not (v.get("thumbnail") or v.get("captions") or v.get("links") is True):
+            p.append("an existing video needs a thumbnail, captions or \"links\": true")
     else:
         for k in ("file", "title", "description"):
             if not v.get(k):
@@ -114,6 +135,11 @@ def problems(d, v):
         p.append(f"privacy must be one of {PRIVACY}")
     if v.get("publish_at") and v.get("privacy") != "private":
         p.append('publish_at needs privacy "private"')
+    rel = v.get("related", [])
+    if not isinstance(rel, list) or not all(isinstance(x, str) and x for x in rel):
+        p.append("related must be a list of file names or YouTube ids")
+    if "links" in v and not isinstance(v["links"], bool):
+        p.append("links must be true or false")
     return p
 
 def pending(d):
@@ -237,6 +263,131 @@ def attach(yt, d, v, r, vid):
             r["captions"] = f"failed: {e.resp.status} {reason(e)}"
         print(f"    captions {r['captions']}")
 
+# ---------- links to the channel's other videos ----------
+NO_WEIGHT = {"what if", "science", "shorts", "short"}
+BROAD = {"space", "astronomy", "biology", "physics", "earth science", "human body", "space news",
+         "ocean science", "body science", "geology", "evolution", "ocean", "nasa", "earth"}
+STOP = set("what if a an the of to in on at by you your we our us it its is are was were be been could would "
+           "just and or for with from how why when where do did does had have has my me this that than "
+           "like who about into out up new".split())
+FULL_STORY = re.compile(r'"([^"\n]{3,100})" on the channel\.')
+AI_LINE = "Narration uses an AI voice"
+MAX_DESC = 5000
+
+def stem(w):
+    w = w.strip("'")
+    w = w[:-2] if w.endswith("'s") else w
+    return w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w
+
+def words(t):
+    t = re.sub(r"#\w+", " ", t.casefold().replace("\u2019", "'"))
+    return {stem(w) for w in re.findall(r"[a-z0-9']+", t) if len(stem(w)) > 2 and stem(w) not in STOP}
+
+def tagset(tags):
+    return {t.strip().casefold() for t in tags or [] if t.strip()}
+
+def iso_seconds(s):
+    m = re.fullmatch(r"P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?", s or "")
+    if not m:
+        return 0
+    dd, h, mi, sec = (int(x or 0) for x in m.groups())
+    return ((dd * 24 + h) * 60 + mi) * 60 + sec
+
+def clean_title(t):
+    return re.sub(r"\s*#\w+", "", t).strip()
+
+def entry(vid, title, tags, short, name=None):
+    return dict(id=vid, title=title, tags=tagset(tags), short=short, name=name,
+                url=f"https://www.youtube.com/shorts/{vid}" if short else f"https://www.youtube.com/watch?v={vid}")
+
+def catalog(yt, pages=4):
+    """The channel's public videos, newest first (about 10 quota units for up to 200 videos)."""
+    ch = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]
+    up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, tok = [], None
+    for _ in range(pages):
+        r = yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=50, pageToken=tok).execute()
+        ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+        tok = r.get("nextPageToken")
+        if not tok:
+            break
+    out = []
+    for i in range(0, len(ids), 50):
+        r = yt.videos().list(part="snippet,status,contentDetails", id=",".join(ids[i:i + 50])).execute()
+        got = {it["id"]: it for it in r.get("items", [])}
+        for vid in ids[i:i + 50]:
+            it = got.get(vid)
+            if not it or it.get("status", {}).get("privacyStatus") != "public":
+                continue                  # never link a private or unlisted video from an earlier batch
+            sn = it["snippet"]
+            secs = iso_seconds(it.get("contentDetails", {}).get("duration"))
+            short = 0 < secs <= 180 or "#shorts" in sn.get("title", "").casefold()
+            out.append(entry(vid, sn.get("title", ""), sn.get("tags", []), short))
+    return out
+
+def score(v, x):
+    common = tagset(v.get("tags")) & x["tags"]
+    s = sum(0 if t in NO_WEIGHT else 1 if t in BROAD else 3 for t in common)
+    return s + len(words(v.get("title", "")) & words(x["title"]))
+
+def pick(v, pool, n, exclude):
+    """Up to n videos from pool for v: its "related" ones first, then the best matches (long-forms win ties)."""
+    out, seen = [], set(exclude)
+    for ref in v.get("related", []):
+        ref = ref[:-4] if ref.endswith(".mp4") else ref
+        x = next((x for x in pool if ref in (x["id"], x["name"])), None)
+        if x and x["id"] not in seen:
+            out.append(x); seen.add(x["id"])
+    ranked = sorted(((score(v, x) + (0 if x["short"] else 2), -i, x) for i, x in enumerate(pool)
+                     if x["id"] not in seen), key=lambda t: (t[0], t[1]), reverse=True)
+    out += [x for s, _, x in ranked if s >= 4]       # a real topic match, not just "space" + "what if"
+    return out[:n]
+
+def link_line(x):
+    t = clean_title(x["title"])
+    return f"- {t} {x['url']}" if t[-1:] in "?!." else f"- {t}: {x['url']}"
+
+def with_links(desc, v, pool, self_id=None, short=False):
+    """desc with links to the channel's videos (see the top of this file). Returns (description, ids)."""
+    by_title = {}
+    for x in pool:
+        if x["id"] != self_id:
+            by_title.setdefault(clean_title(x["title"]).casefold(), x)
+    linked = []
+    def full(m):
+        x = by_title.get(clean_title(m.group(1)).casefold())
+        if not x:
+            return m.group(0)
+        linked.append(x["id"])
+        return f'"{m.group(1)}": {x["url"]}'
+    base = FULL_STORY.sub(full, desc)
+    exclude = {self_id, *linked} | {x["id"] for x in pool if x["id"] in base}
+    picks = pick(v, pool, 2 if short else 3, exclude)
+    lines = base.split("\n")
+    at = next((i for i, ln in enumerate(lines) if ln.startswith(AI_LINE)), None)
+    if at is None:
+        at = len(lines) - 1 if lines and lines[-1].startswith("#") else len(lines)
+    while True:
+        block = ["▶️ Watch next"] + [link_line(x) for x in picks] + [""] if picks else []
+        new = "\n".join(lines[:at] + block + lines[at:])
+        if len(new.encode("utf-8")) <= MAX_DESC:
+            return new, linked + [x["id"] for x in picks]
+        if not picks:
+            return desc, []               # too long even without the list: leave it as it was
+        picks = picks[:-1]
+
+def update_links(yt, vid, sn, v, pool, short):
+    """Rewrite an existing video's live description with links. Returns the linked ids."""
+    desc, ids = with_links(sn.get("description", ""), dict(v, tags=sn.get("tags", []), title=sn["title"]),
+                           pool, self_id=vid, short=short)
+    if not ids or desc == sn.get("description", ""):
+        return []
+    body = {k: sn[k] for k in ("title", "categoryId", "tags", "defaultLanguage", "defaultAudioLanguage") if k in sn}
+    body["description"] = desc
+    yt.videos().update(part="snippet", body=dict(id=vid, snippet=body)).execute()
+    return ids
+
+
 def upload(d):
     from googleapiclient.errors import HttpError
     q = check(d)
@@ -254,6 +405,21 @@ def upload(d):
         res["error"] = f"auth: {e}"; save(rpath, res); print(res["error"]); sys.exit(2)
     res.pop("error", None)
     failed, capped = 0, False
+    pool = []                          # videos that can be linked: this queue's uploads, then the channel's
+    for v in q["videos"]:              # done in an earlier run of this same queue
+        done = res["videos"].get(key(v), {})
+        if done.get("id") and v.get("file"):
+            pool.append(entry(done["id"], v["title"], v.get("tags"), is_short(v), key(v)[:-4]))
+    if any(v.get("links", True) if v.get("file") else v.get("links") is True for v in q["videos"]):
+        try:
+            have = {x["id"] for x in pool}
+            pool += [x for x in catalog(yt) if x["id"] not in have]
+            res.pop("links_note", None)
+        except Exception as e:
+            if isinstance(e, HttpError) and reason(e) in STOP_ALL:
+                res["error"] = f"{e.resp.status} {reason(e)}"; save(rpath, res); print(res["error"]); sys.exit(1)
+            res["links_note"] = f"couldn't read the channel's videos, so only this queue's are linked: {str(e)[:200]}"
+            print(f"    {res['links_note']}")
     for v in q["videos"]:
         r = res["videos"].setdefault(key(v), {})
         if r.get("id") or r.get("skip"):
@@ -269,12 +435,30 @@ def upload(d):
                     r["skip"] = True       # permanent: don't retry every 4 hours
                     failed += 1; save(rpath, res); print(f"    SKIPPED: {r['error']}"); continue
                 attach(yt, d, v, r, vid)
+                if v.get("links") is True and "links" not in r:
+                    known = next((x for x in pool if x["id"] == vid), None)
+                    try:
+                        ids = update_links(yt, vid, items[0]["snippet"], v, pool,
+                                           known["short"] if known else is_short(v))
+                        r["links"] = ids or "nothing to add"
+                    except HttpError as e:
+                        if reason(e) in STOP_ALL:
+                            raise
+                        r["links"] = f"failed: {e.resp.status} {reason(e)}"
+                    print(f"    links {r['links']}")
             else:
                 if capped:
                     r["error"] = "waiting: YouTube's daily upload limit"; failed += 1; continue
                 print(f"upload {v['file']}: {v['title']}", flush=True)
+                send, ids = v, []
+                if v.get("links", True):
+                    try:                   # a links problem must never stop the upload itself
+                        desc, ids = with_links(v["description"], v, pool, short=is_short(v))
+                        send = dict(v, description=desc)
+                    except Exception as e:
+                        print(f"    links skipped: {str(e)[:200]}")
                 try:
-                    vid = send_video(yt, os.path.join(d, v["file"]), v)
+                    vid = send_video(yt, os.path.join(d, v["file"]), send)
                 except HttpError as e:
                     if reason(e) in UPLOAD_CAP:
                         capped = True
@@ -283,8 +467,10 @@ def upload(d):
                         continue
                     raise
                 # record the id at once, so a later failure can never cause a second upload
-                r.update(id=vid, url=watch_url(v, vid), title=v["title"], privacy=v.get("privacy", "unlisted"))
+                r.update(id=vid, url=watch_url(v, vid), title=v["title"], privacy=v.get("privacy", "unlisted"),
+                         links=ids)
                 r.pop("error", None); save(rpath, res)
+                pool.insert(0, entry(vid, v["title"], v.get("tags"), is_short(v), key(v)[:-4]))
                 print(f"    done: {r['url']}", flush=True)
                 attach(yt, d, v, r, vid)
         except HttpError as e:
