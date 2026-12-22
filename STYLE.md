@@ -80,6 +80,9 @@ Write 5 options and pick the one with the clearest single image.
 📚 Sources
 - [Source]
 
+▶️ Watch next            (added by the uploader, don't write it by hand)
+- [Related video title] [link]
+
 Narration uses an AI voice. Animation and music are original.
 
 #whatif #science #space
