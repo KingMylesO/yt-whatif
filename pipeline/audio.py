@@ -132,7 +132,7 @@ PRESET_FOR = {"long": "space", "short_sun": "short", "short_sleep": "sleep",
               "short_b2_med": "sea_s", "short_b2_amoc": "sea_s"}
 
 def music(total, preset, arp_gain, pad_gain):
-    P = PRESETS[preset]; n = int(total * SR) + SR
+    P = PRESETS[preset] if preset in PRESETS else _preset_extra()[preset]; n = int(total * SR) + SR
     L = np.zeros(n); R = np.zeros(n); A = np.zeros(n); SUB = np.zeros(n)
     cache = {}
     nb = int(total / P["bar"]) + 1
@@ -250,6 +250,14 @@ def _music_map():
     m = {}
     for p in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "narration*.py"))):
         m.update(getattr(importlib.import_module(os.path.basename(p)[:-3]), "MUSIC", {}))
+    return m
+
+def _preset_extra():
+    """Batch 11+: narration modules may define their own music presets as MUSIC_PRESETS = {name: dict(...)}."""
+    import glob, importlib, os
+    m = {}
+    for p in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "narration*.py"))):
+        m.update(getattr(importlib.import_module(os.path.basename(p)[:-3]), "MUSIC_PRESETS", {}))
     return m
 
 def _movavg_same(a, k):

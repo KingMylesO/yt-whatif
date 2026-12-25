@@ -46,15 +46,22 @@
 - What If You Stood on Earth's Quasi-Moon? (long; Tianwen-2 touchdown and first sample at Kamoʻoalewa, CNSA 5 Dec 2026) — Shorts: China Just Grabbed a Piece of Earth's Quasi-Moon; What If You Jumped on a Tiny Asteroid?; What If Earth Had No Tilt? (December solstice, 21 Dec 2026); NASA's New Telescope Just Showed 300 Million Stars (Roman first images, 7 Dec 2026); What If a Volcano Exploded 6 km Under the Sea? (Mariana Trench, Stern et al., Nov 2026)
 - What If Humans Kept Their Tails? (long; owner's backlog; Xia et al., Nature 2024) — Shorts: You Had a Tail Before You Were Born; What If You Could Swivel Your Ears Like a Cat? (Saarland ear-muscle studies); What If You Only Drank Seawater? (owner's backlog)
 
+## Batch 11 (2026-12-25, Friday) — all 10 uploaded Unlisted with the channel's own uploader on 2026-12-25 (~03:10 WAT)
+- What If There's a Hidden Planet Beyond Neptune? (long; Asteroid Institute/Rubin ~6,200 new objects, 10 Dec 2026; Planet X2, MNRAS 23 Nov 2026) — Shorts: 6,200 New Objects Just Turned Up in Our Solar System; What If a Rogue Planet Entered the Solar System? (owner's backlog); What If Earth's Orbit Were Stretched? (perihelion 3 Jan 2027)
+- What If You Visited Earth 4 Billion Years Ago? (long; owner's backlog fast-spinning early Earth; Jack Hills zircons, Valley et al., Nature 2026) — Shorts: Earth Once Had a Day Just Hours Long; What If the Moon Were Twice as Close?; Japan Helped Tear Baja California From Mexico (Science 2026, news Dec 2026)
+- The Crush Files #4 Do Your Pupils Grow When You See Your Crush?; #5 Why You Can't Stop Thinking About Your Crush
+
 ## The Crush Files
 - #1 What Your Brain Does When Your Crush Texts Back (Short, made 2026-11-20) — uploaded Unlisted 2026-11-21: https://www.youtube.com/shorts/T460l6IQHBI
 - #2 Why You Blush Around Your Crush (batch 07, 2026-11-27) — https://www.youtube.com/shorts/OjHkAsKYO3k
 - #3 Why Your Crush Gives You Butterflies (batch 07, 2026-11-27) — https://www.youtube.com/shorts/nNvo9tk5v4E
+- #4 Do Your Pupils Grow When You See Your Crush? (batch 11, 2026-12-25) — https://www.youtube.com/shorts/HAvmckuGEYw
+- #5 Why You Can't Stop Thinking About Your Crush (batch 11, 2026-12-25) — https://www.youtube.com/shorts/fWkbVHSoRN8
 
 # Crush Files backlog (Kai, 3D-world/2D-character style; use 2 per run, never repeat)
-~~Butterflies in your stomach (adrenaline, gut blood flow)~~ (used: #3, 2026-11-27) · ~~Why you blush around your crush~~ (used: #2, 2026-11-27) · Your heart rate when they walk in · ~~What your brain does when they text back (dopamine, reward)~~ (used: #1, 2026-11-20) · Why you can't stop thinking about them · Why you get clumsy and forget words · Why time flies when you're together · Do your pupils really grow when you see them? · Is love at first sight real? · Why rejection literally hurts (social pain studies) · Why you replay every conversation at 3 a.m. · Why a crush's voice sounds different · Why you notice their name everywhere (attention bias) · Why crushes fade · The science of a first-text panic
+~~Butterflies in your stomach (adrenaline, gut blood flow)~~ (used: #3, 2026-11-27) · ~~Why you blush around your crush~~ (used: #2, 2026-11-27) · Your heart rate when they walk in · ~~What your brain does when they text back (dopamine, reward)~~ (used: #1, 2026-11-20) · ~~Why you can't stop thinking about them~~ (used: #5, 2026-12-25) · Why you get clumsy and forget words · Why time flies when you're together · ~~Do your pupils really grow when you see them?~~ (used: #4, 2026-12-25) · Is love at first sight real? · Why rejection literally hurts (social pain studies) · Why you replay every conversation at 3 a.m. · Why a crush's voice sounds different · Why you notice their name everywhere (attention bias) · Why crushes fade · The science of a first-text panic
 
 # Backlog (owner's ideas, use first)
-Space: Earth stopped spinning · falling into Jupiter · a rogue planet enters the Solar System · ~~a moon with its own moon ("moonmoons")~~ (batch 07 Short) · Earth orbiting two suns · a day longer than a year, like Venus · Earth inside a nebula
-Earth: it never stopped raining · ~~every volcano erupted at once~~ (batch 07) · oceans twice as deep · every ant disappeared · a fast-spinning early Earth with few-hour days
+Space: Earth stopped spinning · falling into Jupiter · ~~a rogue planet enters the Solar System~~ (batch 11 Short) · ~~a moon with its own moon ("moonmoons")~~ (batch 07 Short) · Earth orbiting two suns · a day longer than a year, like Venus · Earth inside a nebula
+Earth: it never stopped raining · ~~every volcano erupted at once~~ (batch 07) · oceans twice as deep · every ant disappeared · ~~a fast-spinning early Earth with few-hour days~~ (batch 11)
 Human body: ~~only drinking seawater~~ (batch 10 Short) · frozen and woken in 100 years · ~~blue copper-based blood like an octopus~~ (batch 08 Short) · ~~breathing with a bird's lungs~~ (batch 08) · ~~humans kept their tails~~ (batch 10) · ~~a tardigrade's survival tricks~~ (batch 09)
