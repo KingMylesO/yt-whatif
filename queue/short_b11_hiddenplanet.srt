@@ -1,0 +1,63 @@
+1
+00:00:00,150 --> 00:00:02,631
+One month of telescope pictures.
+
+2
+00:00:02,631 --> 00:00:04,259
+One clever algorithm.
+
+3
+00:00:04,259 --> 00:00:07,438
+About 6,200 objects nobody had ever seen.
+
+4
+00:00:07,950 --> 00:00:11,570
+The pictures came from the Vera Rubin Observatory in Chile.
+
+5
+00:00:11,570 --> 00:00:16,110
+The algorithm, called THOR, links single faint dots from different nights.
+
+6
+00:00:16,617 --> 00:00:18,430
+Most are main-belt asteroids.
+
+7
+00:00:18,430 --> 00:00:23,246
+A handful pass near Earth, and one seems to come from the distant Oort Cloud.
+
+8
+00:00:23,546 --> 00:00:25,753
+Like and subscribe for more space news.
+
+9
+00:00:26,250 --> 00:00:29,088
+Now, Rubin may help solve a bigger mystery.
+
+10
+00:00:29,088 --> 00:00:32,719
+Some distant icy worlds have strangely lined-up orbits.
+
+11
+00:00:33,217 --> 00:00:36,629
+A new study suggests a hidden planet, about twice Earth's mass,
+
+12
+00:00:36,629 --> 00:00:37,983
+could be tugging on them.
+
+13
+00:00:38,483 --> 00:00:39,840
+But nobody has seen it.
+
+14
+00:00:39,840 --> 00:00:41,138
+It may not even exist.
+
+15
+00:00:41,650 --> 00:00:43,370
+So what if it's really out there?
+
+16
+00:00:43,370 --> 00:00:44,726
+Full story on the channel.
