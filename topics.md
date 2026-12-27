@@ -51,6 +51,11 @@
 - What If You Visited Earth 4 Billion Years Ago? (long; owner's backlog fast-spinning early Earth; Jack Hills zircons, Valley et al., Nature 2026) — Shorts: Earth Once Had a Day Just Hours Long; What If the Moon Were Twice as Close?; Japan Helped Tear Baja California From Mexico (Science 2026, news Dec 2026)
 - The Crush Files #4 Do Your Pupils Grow When You See Your Crush?; #5 Why You Can't Stop Thinking About Your Crush
 
+## Batch 12 (2026-12-27, Sunday, run by hand) — IN PRODUCTION; number and topics are taken, the next run is batch 13
+- What If You Lived in the Clouds of Venus? (long; Venus at greatest elongation 3 Jan 2027, NASA NIAC Venus cloud sample return Dec 2026) — Shorts: Venus teaser; What If a Day Lasted Longer Than a Year? (owner's backlog)
+- What If You Were Frozen for 100 Years? (long; owner's backlog) — Shorts: frozen teaser; What If You Could Hibernate All Winter?
+- Extra Shorts: What If You Could Fly on Titan? (Dec 2026 news); Starship double catch (Dec 2026); What If Your Heart Could Regrow Itself? (Dec 2026 news); What If Every Ant Disappeared? (owner's backlog)
+
 ## The Crush Files
 - #1 What Your Brain Does When Your Crush Texts Back (Short, made 2026-11-20) — uploaded Unlisted 2026-11-21: https://www.youtube.com/shorts/T460l6IQHBI
 - #2 Why You Blush Around Your Crush (batch 07, 2026-11-27) — https://www.youtube.com/shorts/OjHkAsKYO3k
