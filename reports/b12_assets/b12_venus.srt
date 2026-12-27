@@ -1,0 +1,711 @@
+1
+00:00:00,300 --> 00:00:03,063
+The ground on Venus is hot enough to melt lead,
+
+2
+00:00:03,063 --> 00:00:05,768
+under air so heavy it could crush a submarine.
+
+3
+00:00:06,268 --> 00:00:07,494
+But go straight up.
+
+4
+00:00:07,494 --> 00:00:11,944
+About 55 kilometres above that ground, it's roughly room temperature.
+
+5
+00:00:12,444 --> 00:00:19,037
+NASA scientist Geoffrey Landis has called this layer of sky the most Earth-like place in the Solar System,
+
+6
+00:00:19,037 --> 00:00:20,530
+outside of Earth itself.
+
+7
+00:00:21,030 --> 00:00:22,282
+There's just no floor.
+
+8
+00:00:22,282 --> 00:00:24,046
+So what if you moved in anyway?
+
+9
+00:00:24,046 --> 00:00:26,380
+What if you lived in the clouds of Venus?
+
+10
+00:00:32,533 --> 00:00:34,576
+This is a great week to ask.
+
+11
+00:00:34,576 --> 00:00:39,171
+On the 3rd of January, 2027, Venus reaches greatest elongation.
+
+12
+00:00:39,171 --> 00:00:43,256
+That's when it appears farthest from the Sun in our sky.
+
+13
+00:00:43,756 --> 00:00:45,339
+Look east before sunrise.
+
+14
+00:00:45,339 --> 00:00:48,759
+After the Moon, Venus is the brightest thing up there.
+
+15
+00:00:48,759 --> 00:00:52,431
+Through a small telescope, it looks like a tiny half-moon.
+
+16
+00:00:52,931 --> 00:00:54,824
+And on the 18th of December,
+
+17
+00:00:54,824 --> 00:00:58,676
+NASA posted details of a bold idea it's helping to study.
+
+18
+00:00:58,676 --> 00:01:02,731
+Scoop up bits of Venus's clouds, and fly them home to Earth.
+
+19
+00:01:03,231 --> 00:01:05,598
+It's a concept, not an approved mission.
+
+20
+00:01:05,598 --> 00:01:08,498
+But people are seriously working on those clouds.
+
+21
+00:01:08,998 --> 00:01:10,374
+So here are the rules.
+
+22
+00:01:10,374 --> 00:01:11,812
+You bring your own air.
+
+23
+00:01:11,812 --> 00:01:13,875
+Real measurements are your guide.
+
+24
+00:01:13,875 --> 00:01:16,501
+And when scientists disagree, I'll say so.
+
+25
+00:01:19,267 --> 00:01:21,402
+First, let's rule out the ground floor.
+
+26
+00:01:21,902 --> 00:01:25,983
+NASA puts the surface at about 467 degrees Celsius.
+
+27
+00:01:25,983 --> 00:01:31,264
+The air presses on you 93 times harder than at sea level on Earth.
+
+28
+00:01:31,764 --> 00:01:36,192
+By our rough math, that's like being more than 900 metres down in the ocean.
+
+29
+00:01:36,692 --> 00:01:40,852
+In 1982, the Soviet lander Venera 13 touched down here.
+
+30
+00:01:40,852 --> 00:01:43,877
+It was built to last about half an hour.
+
+31
+00:01:43,877 --> 00:01:49,474
+It managed 127 minutes, and sent back colour pictures before the heat won.
+
+32
+00:01:49,974 --> 00:01:51,201
+Just over two hours.
+
+33
+00:01:51,201 --> 00:01:54,639
+That's still the record for any machine on this surface.
+
+34
+00:01:54,639 --> 00:01:56,051
+So, no house down here.
+
+35
+00:01:58,800 --> 00:02:00,209
+So step into the lift.
+
+36
+00:02:00,209 --> 00:02:02,643
+It doesn't exist, but imagine it does.
+
+37
+00:02:03,143 --> 00:02:08,017
+48 kilometres up, NASA gives a range of 30 to 70 degrees Celsius.
+
+38
+00:02:08,017 --> 00:02:11,167
+Uncomfortable, but it's no longer an oven.
+
+39
+00:02:11,667 --> 00:02:16,818
+At 50 kilometres, the pressure is about the same as at sea level on Earth.
+
+40
+00:02:16,818 --> 00:02:17,514
+The catch?
+
+41
+00:02:17,514 --> 00:02:19,533
+It's still around 75 degrees.
+
+42
+00:02:20,033 --> 00:02:20,786
+Keep going.
+
+43
+00:02:20,786 --> 00:02:23,524
+At 56 kilometres, it's about 20 degrees.
+
+44
+00:02:23,524 --> 00:02:25,168
+A nice spring afternoon.
+
+45
+00:02:25,168 --> 00:02:28,591
+The pressure is now a little over half of Earth's,
+
+46
+00:02:28,591 --> 00:02:31,192
+like standing on a very high mountain.
+
+47
+00:02:31,692 --> 00:02:33,111
+So there's a trade-off.
+
+48
+00:02:33,111 --> 00:02:35,825
+Go lower, and the air is thicker but hotter.
+
+49
+00:02:35,825 --> 00:02:38,231
+Go higher, and it's cooler but thinner.
+
+50
+00:02:38,231 --> 00:02:41,501
+Your sweet spot is a band only a few kilometres tall.
+
+51
+00:02:42,001 --> 00:02:44,707
+Gravity is about 90 percent of Earth's.
+
+52
+00:02:44,707 --> 00:02:50,258
+If your scales say 70 kilos at home, by our rough math they'd say about 63 here.
+
+53
+00:02:50,758 --> 00:02:54,167
+And the air above you blocks a lot of space radiation.
+
+54
+00:02:54,167 --> 00:02:57,638
+Dale Arney, who worked on a NASA study of these clouds,
+
+55
+00:02:57,638 --> 00:02:59,595
+compared it to being in Canada.
+
+56
+00:03:02,333 --> 00:03:03,509
+But how do you stay up?
+
+57
+00:03:03,509 --> 00:03:05,655
+Here's the best trick in this whole story.
+
+58
+00:03:06,155 --> 00:03:11,062
+Venus's air is almost all carbon dioxide, and carbon dioxide is heavy.
+
+59
+00:03:11,062 --> 00:03:13,234
+The air you breathe is lighter.
+
+60
+00:03:13,234 --> 00:03:18,631
+So on Venus, a bubble of breathable air floats, the way helium does on Earth.
+
+61
+00:03:19,131 --> 00:03:21,867
+Which means you don't have to hang under your balloon.
+
+62
+00:03:21,867 --> 00:03:23,032
+You can live inside it.
+
+63
+00:03:23,532 --> 00:03:30,119
+One study gives the lift at 56 kilometres as about 280 grams for every cubic metre of air.
+
+64
+00:03:30,119 --> 00:03:35,535
+By our rough math, a bubble 10 metres wide could hold up nearly 150 kilos.
+
+65
+00:03:35,535 --> 00:03:38,462
+That's two people, and not much luggage.
+
+66
+00:03:38,462 --> 00:03:41,389
+A real home would need to be far bigger.
+
+67
+00:03:41,889 --> 00:03:45,088
+NASA engineers once sketched something like it.
+
+68
+00:03:45,088 --> 00:03:50,533
+Their concept, called HAVOC, was a solar-powered airship nearly 130 metres long.
+
+69
+00:03:50,533 --> 00:03:53,596
+That's about twice the length of a jumbo jet.
+
+70
+00:03:53,596 --> 00:03:56,182
+Two astronauts would stay for 30 days.
+
+71
+00:03:56,182 --> 00:03:59,381
+It was only a study, never an approved mission.
+
+72
+00:03:59,881 --> 00:04:02,623
+But balloons really have flown here.
+
+73
+00:04:02,623 --> 00:04:08,410
+In June, 1985, the Soviet Vega probes dropped two of them into these clouds.
+
+74
+00:04:08,410 --> 00:04:10,770
+Each was about 3.5 metres wide.
+
+75
+00:04:11,270 --> 00:04:13,805
+They floated at around 54 kilometres,
+
+76
+00:04:13,805 --> 00:04:17,161
+and kept talking to Earth for more than 46 hours.
+
+77
+00:04:17,161 --> 00:04:20,243
+No balloon has flown on another planet since.
+
+78
+00:04:23,000 --> 00:04:24,446
+Now, the neighbourhood.
+
+79
+00:04:24,446 --> 00:04:28,658
+Those pretty, creamy clouds are made of concentrated sulfuric acid.
+
+80
+00:04:29,158 --> 00:04:32,268
+So to step outside, you may not need a pressure suit.
+
+81
+00:04:32,268 --> 00:04:35,906
+But you do need an oxygen mask, and every bit of skin covered.
+
+82
+00:04:36,406 --> 00:04:39,086
+Luckily, some plastics shrug off acid.
+
+83
+00:04:39,086 --> 00:04:45,150
+NASA researchers soaked a clear Teflon film in strong sulfuric acid for up to 30 days.
+
+84
+00:04:45,150 --> 00:04:48,747
+It still let through about 90 percent of the light.
+
+85
+00:04:49,247 --> 00:04:50,713
+Then there's the wind.
+
+86
+00:04:50,713 --> 00:04:54,511
+Near the equator, it blows at around 100 metres a second.
+
+87
+00:04:54,511 --> 00:04:56,576
+That's as fast as a racing car.
+
+88
+00:04:57,076 --> 00:05:00,303
+And you'd barely feel it, because you're drifting along with it.
+
+89
+00:05:00,303 --> 00:05:01,463
+Like a leaf on a river.
+
+90
+00:05:01,963 --> 00:05:02,886
+And lightning?
+
+91
+00:05:02,886 --> 00:05:03,810
+Nobody's sure.
+
+92
+00:05:03,810 --> 00:05:04,733
+This December,
+
+93
+00:05:04,733 --> 00:05:12,119
+a University of Colorado team reported that signals once linked to Venus lightning may come from somewhere else.
+
+94
+00:05:12,119 --> 00:05:16,274
+They say there's still no conclusive evidence of it from orbit.
+
+95
+00:05:16,774 --> 00:05:19,759
+If you'd spend a night up here, give this video a like,
+
+96
+00:05:19,759 --> 00:05:21,496
+and subscribe for the next trip.
+
+97
+00:05:24,233 --> 00:05:26,653
+So what does a day in your cloud home feel like?
+
+98
+00:05:27,153 --> 00:05:32,340
+Down on the ground, one sunrise to the next takes about 117 Earth days.
+
+99
+00:05:32,840 --> 00:05:34,573
+But you're riding the wind.
+
+100
+00:05:34,573 --> 00:05:38,682
+It carries you all the way around the planet in about 110 hours.
+
+101
+00:05:38,682 --> 00:05:42,469
+So by our rough math, you get a bit over two days of light,
+
+102
+00:05:42,469 --> 00:05:44,587
+then a bit over two days of dark.
+
+103
+00:05:45,087 --> 00:05:47,052
+And your Sun comes up in the west.
+
+104
+00:05:47,052 --> 00:05:49,479
+Venus spins backwards compared with Earth.
+
+105
+00:05:49,979 --> 00:05:50,740
+You wake up.
+
+106
+00:05:50,740 --> 00:05:53,973
+Out of the window there's no ground, and no street.
+
+107
+00:05:53,973 --> 00:05:58,283
+Just layer after layer of pale yellow haze, above you and below you.
+
+108
+00:05:58,783 --> 00:06:00,875
+Breakfast comes from the greenhouse.
+
+109
+00:06:00,875 --> 00:06:03,200
+Plants need carbon dioxide and sunlight,
+
+110
+00:06:03,200 --> 00:06:05,815
+and up here you'll never run short of either.
+
+111
+00:06:06,315 --> 00:06:09,851
+Then you go out and wipe the acid off the solar panels.
+
+112
+00:06:09,851 --> 00:06:15,251
+Venus gets much more sunlight than Earth, so in the daytime, power is the easy part.
+
+113
+00:06:15,751 --> 00:06:17,337
+Water is the hard part.
+
+114
+00:06:17,337 --> 00:06:21,682
+One study suggests stripping hydrogen out of the sulfuric acid.
+
+115
+00:06:21,682 --> 00:06:24,717
+Combine that with oxygen, and you get water.
+
+116
+00:06:24,717 --> 00:06:27,268
+So your morning tea is made of cloud.
+
+117
+00:06:27,268 --> 00:06:28,992
+After a lot of chemistry.
+
+118
+00:06:31,733 --> 00:06:32,757
+What could go wrong?
+
+119
+00:06:32,757 --> 00:06:33,678
+Start with a hole.
+
+120
+00:06:34,178 --> 00:06:37,451
+On a spaceship, a hole means your air rushes out.
+
+121
+00:06:37,451 --> 00:06:41,259
+Here, the pressure is almost the same inside and outside.
+
+122
+00:06:41,259 --> 00:06:48,339
+So the same study says even a large tear in a city-sized home would take thousands of hours to leak badly.
+
+123
+00:06:48,339 --> 00:06:50,476
+You'd have time to find a patch.
+
+124
+00:06:50,976 --> 00:06:52,374
+Sinking is much worse.
+
+125
+00:06:52,374 --> 00:06:53,518
+By our rough math,
+
+126
+00:06:53,518 --> 00:06:58,157
+around here it gets about 9 degrees hotter with every kilometre you fall.
+
+127
+00:06:58,657 --> 00:07:00,260
+And nothing will catch you.
+
+128
+00:07:00,260 --> 00:07:03,523
+Not until you reach the same rocks that beat Venera 13.
+
+129
+00:07:04,023 --> 00:07:08,671
+The Vega balloons found surprising currents too, pushing them up and down.
+
+130
+00:07:08,671 --> 00:07:10,869
+So always, always carry spare lift.
+
+131
+00:07:11,369 --> 00:07:13,675
+And you can't pop out for milk.
+
+132
+00:07:13,675 --> 00:07:17,172
+In NASA's concept, the trip out takes 110 days.
+
+133
+00:07:17,172 --> 00:07:18,957
+The trip home takes 300.
+
+134
+00:07:19,457 --> 00:07:21,255
+Leaving is the hardest part.
+
+135
+00:07:21,255 --> 00:07:24,145
+You'd have to launch a rocket from a balloon.
+
+136
+00:07:24,145 --> 00:07:25,108
+In that design,
+
+137
+00:07:25,108 --> 00:07:29,602
+the rocket home took up nearly 60 of the airship's 70 tonnes of cargo.
+
+138
+00:07:32,367 --> 00:07:33,320
+One more question.
+
+139
+00:07:33,320 --> 00:07:35,279
+What if something already lives here?
+
+140
+00:07:35,779 --> 00:07:41,621
+In 2020, a team led by Jane Greaves reported a gas called phosphine in these clouds.
+
+141
+00:07:41,621 --> 00:07:45,099
+On Earth, it's linked to microbes and to industry.
+
+142
+00:07:45,599 --> 00:07:48,027
+Other scientists rechecked the data.
+
+143
+00:07:48,027 --> 00:07:52,140
+One group argued the signal could be ordinary sulfur dioxide.
+
+144
+00:07:52,140 --> 00:07:55,715
+Several other telescopes struggled to find it at all.
+
+145
+00:07:56,215 --> 00:08:01,060
+In 2024, the team came back with much more data, plus hints of ammonia.
+
+146
+00:08:01,060 --> 00:08:03,585
+Those results were still preliminary.
+
+147
+00:08:03,585 --> 00:08:07,884
+And nobody has shown that anything alive is making these gases.
+
+148
+00:08:08,384 --> 00:08:09,814
+There's another mystery.
+
+149
+00:08:09,814 --> 00:08:14,521
+Something in the clouds soaks up roughly half of the solar energy that arrives.
+
+150
+00:08:14,521 --> 00:08:16,845
+Scientists still don't know what it is.
+
+151
+00:08:17,345 --> 00:08:19,719
+That's why researchers want a sample.
+
+152
+00:08:19,719 --> 00:08:22,028
+The concept NASA is helping to fund,
+
+153
+00:08:22,028 --> 00:08:24,595
+led by Christopher Carr at Georgia Tech,
+
+154
+00:08:24,595 --> 00:08:28,508
+would collect droplets from a balloon, launch them by rocket,
+
+155
+00:08:28,508 --> 00:08:30,626
+and bring them to a lab on Earth.
+
+156
+00:08:31,467 --> 00:08:32,729
+But here's the twist.
+
+157
+00:08:32,729 --> 00:08:34,712
+We often call Venus Earth's twin.
+
+158
+00:08:34,712 --> 00:08:36,455
+A blue world that went wrong.
+
+159
+00:08:36,955 --> 00:08:37,859
+Maybe it was.
+
+160
+00:08:37,859 --> 00:08:38,554
+This year,
+
+161
+00:08:38,554 --> 00:08:43,492
+a team in the United States estimated that if Venus ever was habitable,
+
+162
+00:08:43,492 --> 00:08:45,996
+that lasted about 300 million years,
+
+163
+00:08:45,996 --> 00:08:49,404
+and probably ended more than 3 billion years ago.
+
+164
+00:08:49,904 --> 00:08:50,733
+But in 2024,
+
+165
+00:08:50,733 --> 00:08:55,775
+a Cambridge team worked out what Venus's volcanoes must be breathing out.
+
+166
+00:08:55,775 --> 00:08:57,433
+At most 6 percent water.
+
+167
+00:08:57,433 --> 00:08:59,367
+On Earth, it's mostly steam.
+
+168
+00:08:59,367 --> 00:09:04,064
+So they think Venus was probably never wet enough for oceans at all.
+
+169
+00:09:04,564 --> 00:09:08,612
+If they're right, the most Earth-like Venus isn't lost in the past.
+
+170
+00:09:08,612 --> 00:09:10,968
+It's up here, in the clouds, right now.
+
+171
+00:09:11,468 --> 00:09:15,775
+A planned NASA probe called DAVINCI would fall through this same air,
+
+172
+00:09:15,775 --> 00:09:18,459
+and help test whether Venus was always dry.
+
+173
+00:09:19,300 --> 00:09:23,444
+So, living in the clouds of Venus means air that holds you up,
+
+174
+00:09:23,444 --> 00:09:27,188
+a Sun that rises in the west, nights that last two days,
+
+175
+00:09:27,188 --> 00:09:28,792
+and acid on the windows.
+
+176
+00:09:28,792 --> 00:09:30,463
+Just don't drop anything.
+
+177
+00:09:30,963 --> 00:09:34,100
+Would you take the sky of Venus, or the ground of Mars?
+
+178
+00:09:34,100 --> 00:09:35,469
+Tell me in the comments.

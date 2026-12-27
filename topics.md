@@ -51,10 +51,9 @@
 - What If You Visited Earth 4 Billion Years Ago? (long; owner's backlog fast-spinning early Earth; Jack Hills zircons, Valley et al., Nature 2026) — Shorts: Earth Once Had a Day Just Hours Long; What If the Moon Were Twice as Close?; Japan Helped Tear Baja California From Mexico (Science 2026, news Dec 2026)
 - The Crush Files #4 Do Your Pupils Grow When You See Your Crush?; #5 Why You Can't Stop Thinking About Your Crush
 
-## Batch 12 (2026-12-27, Sunday, run by hand) — IN PRODUCTION; number and topics are taken, the next run is batch 13
-- What If You Lived in the Clouds of Venus? (long; Venus at greatest elongation 3 Jan 2027, NASA NIAC Venus cloud sample return Dec 2026) — Shorts: Venus teaser; What If a Day Lasted Longer Than a Year? (owner's backlog)
-- What If You Were Frozen for 100 Years? (long; owner's backlog) — Shorts: frozen teaser; What If You Could Hibernate All Winter?
-- Extra Shorts: What If You Could Fly on Titan? (Dec 2026 news); Starship double catch (Dec 2026); What If Your Heart Could Regrow Itself? (Dec 2026 news); What If Every Ant Disappeared? (owner's backlog)
+## Batch 12 (2026-12-27, Sunday, run by hand) — all 10 uploaded Unlisted with the channel's own uploader on 2026-12-27 (~23:25 WAT)
+- What If You Lived in the Clouds of Venus? (long; Venus at greatest elongation 3 Jan 2027, NASA NIAC cloud sample study page 18 Dec 2026) — Shorts: On Venus, Your Air Could Float a House; What If a Day Lasted Longer Than a Year? (owner's backlog); What If You Could Fly on Titan? (methanimine, Dec 2026); What If Rockets Flew Like Airplanes? (Starship Flight 16 double catch, 21–22 Dec 2026)
+- What If You Were Frozen for 100 Years? (long; owner's backlog) — Shorts: Frozen Today, Awake in 2127?; What If You Could Hibernate All Winter?; What If Your Heart Could Regrow Itself? (CNIC, 27 Nov 2026); What If Every Ant Disappeared? (owner's backlog)
 
 ## The Crush Files
 - #1 What Your Brain Does When Your Crush Texts Back (Short, made 2026-11-20) — uploaded Unlisted 2026-11-21: https://www.youtube.com/shorts/T460l6IQHBI
@@ -67,6 +66,6 @@
 ~~Butterflies in your stomach (adrenaline, gut blood flow)~~ (used: #3, 2026-11-27) · ~~Why you blush around your crush~~ (used: #2, 2026-11-27) · Your heart rate when they walk in · ~~What your brain does when they text back (dopamine, reward)~~ (used: #1, 2026-11-20) · ~~Why you can't stop thinking about them~~ (used: #5, 2026-12-25) · Why you get clumsy and forget words · Why time flies when you're together · ~~Do your pupils really grow when you see them?~~ (used: #4, 2026-12-25) · Is love at first sight real? · Why rejection literally hurts (social pain studies) · Why you replay every conversation at 3 a.m. · Why a crush's voice sounds different · Why you notice their name everywhere (attention bias) · Why crushes fade · The science of a first-text panic
 
 # Backlog (owner's ideas, use first)
-Space: Earth stopped spinning · falling into Jupiter · ~~a rogue planet enters the Solar System~~ (batch 11 Short) · ~~a moon with its own moon ("moonmoons")~~ (batch 07 Short) · Earth orbiting two suns · a day longer than a year, like Venus · Earth inside a nebula
-Earth: it never stopped raining · ~~every volcano erupted at once~~ (batch 07) · oceans twice as deep · every ant disappeared · ~~a fast-spinning early Earth with few-hour days~~ (batch 11)
-Human body: ~~only drinking seawater~~ (batch 10 Short) · frozen and woken in 100 years · ~~blue copper-based blood like an octopus~~ (batch 08 Short) · ~~breathing with a bird's lungs~~ (batch 08) · ~~humans kept their tails~~ (batch 10) · ~~a tardigrade's survival tricks~~ (batch 09)
+Space: Earth stopped spinning · falling into Jupiter · ~~a rogue planet enters the Solar System~~ (batch 11 Short) · ~~a moon with its own moon ("moonmoons")~~ (batch 07 Short) · Earth orbiting two suns · ~~a day longer than a year, like Venus~~ (batch 12 Short) · Earth inside a nebula
+Earth: it never stopped raining · ~~every volcano erupted at once~~ (batch 07) · oceans twice as deep · ~~every ant disappeared~~ (batch 12 Short) · ~~a fast-spinning early Earth with few-hour days~~ (batch 11)
+Human body: ~~only drinking seawater~~ (batch 10 Short) · ~~frozen and woken in 100 years~~ (batch 12) · ~~blue copper-based blood like an octopus~~ (batch 08 Short) · ~~breathing with a bird's lungs~~ (batch 08) · ~~humans kept their tails~~ (batch 10) · ~~a tardigrade's survival tricks~~ (batch 09)

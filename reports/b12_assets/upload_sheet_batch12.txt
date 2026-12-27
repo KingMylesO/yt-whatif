@@ -1,0 +1,264 @@
+UPLOAD SHEET — Batch 12, 2026-12-27
+Privacy: Unlisted (switch to Public after processing). Category: Science & Technology. Not made for kids.
+Altered/synthetic content: No (animated, AI narrator disclosed in description).
+
+======================================================================
+1. What If You Lived in the Clouds of Venus?
+File: b12_venus.mp4   Type: Long-form
+Thumbnail: thumbnail_venus.png   Captions: b12_venus.srt
+Tags: Venus, clouds of Venus, living on Venus, Venus cloud city, floating city, HAVOC, NASA, NIAC, Venera 13, Vega balloons, phosphine, life on Venus, sulfuric acid, DAVINCI, Venus 2027, planets, space, what if
+
+Description:
+The ground on Venus is hot enough to melt lead, but about 55 km up it's roughly room temperature, and the air you breathe would float. With Venus at greatest elongation on 3 January 2027, and a NASA-funded concept study (page dated 18 December 2026) looking at bringing its clouds to Earth, what would it take to live up there? The study is a concept, not an approved mission. Our own estimates are labelled as rough math.
+
+⏱️ Chapters
+0:00 Room temperature, no floor
+0:30 Happening now: Venus at dawn
+1:17 The ground floor: 467 °C
+1:56 Going up: 0 to 56 km
+3:00 Air that floats
+4:20 Acid clouds and wind
+5:22 One day up here
+6:29 What goes wrong
+7:30 Is anyone home? The phosphine debate
+8:31 Was Venus ever like Earth?
+9:19 Venus or Mars?
+
+📚 Sources
+- NASA Science: Venus facts: https://science.nasa.gov/venus/facts
+- Space Daily: Venera 13: https://www.spacedaily.com/in-1982-the-soviet-union-landed-a-probe-on-the-surface-of-venus-that-survived-127-minutes-in-heat-that-melts-lead-and-pressure-dense-enough-to-crush-a-submarine-long-enough-to-scan-back-two/
+- NASA NTRS: Venus cities, AIAA ASCEND paper: https://ntrs.nasa.gov/api/citations/20205008515/downloads/Venus_cities-AIAA-ASCEND-smaller.pdf
+- IEEE Spectrum on NASA's HAVOC study: https://spectrum.ieee.org/aerospace/space-flight/nasa-study-proposes-airships-cloud-cities-for-venus-exploration
+- Landis 2003, Colonization of Venus (NASA NTRS): https://ntrs.nasa.gov/citations/20030022668
+- The Planetary Society: calendar of space events 2027: https://www.planetary.org/articles/calendar-of-space-events-2027
+- NASA NIAC page: https://nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2
+- Universe Today (27 Dec 2026): https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth
+- Space.com: Venera 13: https://www.space.com/18551-venera-13.html
+- Guinness World Records: https://guinnessworldrecords.com/world-records/78367-longest-time-survived-on-venus-by-a-spacecraft
+- NASA NTRS: HAVOC: https://ntrs.nasa.gov/api/citations/20160006580/downloads/20160006580.pdf
+- NASA PDS: VEGA balloons: https://pds-atmospheres.nmsu.edu/data_and_services/atmospheres_data/VENUS/vega.html
+- Vega program: https://en.wikipedia.org/wiki/Vega_program
+- 19FortyFive (Sept 2026): https://www.19fortyfive.com/2026/09/in-june-1985-russia-flew-2-balloons-through-the-sulfuric-acid-clouds-of-venus-they-rode-150-mile-an-hour-winds-for-46-hours-and-11600-kilometers-and-no-balloon-has-flown-on-another-planet-since/
+- Universe Today (15 Dec 2026): https://www.universetoday.com/articles/lightning-on-venus-good-question
+- Space.com (2024): https://www.space.com/venus-atmosphere-phosphine-ammonia-possibility-of-life
+- "Claimed detection of PH3 … consistent with mesospheric SO2" (arXiv): https://arxiv.org/pdf/2101.09837
+- National Geographic: https://www.nationalgeographic.com/science/article/venus-might-not-have-much-phosphine-dampening-hopes-for-life
+- Universe Today: Could life have ever existed on Venus?: https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus
+- University of Cambridge (2 Dec 2024): https://www.cam.ac.uk/research/news/researchers-deal-a-blow-to-theory-that-venus-once-had-liquid-water-on-its-surface
+
+Narration uses an AI voice. Animation and music are original.
+
+#whatif #space #science
+
+======================================================================
+2. What If You Were Frozen for 100 Years?
+File: b12_frozen.mp4   Type: Long-form
+Thumbnail: thumbnail_frozen.png   Captions: b12_frozen.srt
+Tags: what if you were frozen, frozen for 100 years, suspended animation, cryopreservation, vitrification, wood frog, frozen frog, nanowarming, frozen kidney, mouse brain, memory, liquid nitrogen, waking up in the future, 2127, human body, biology, science, what if
+
+Description:
+A small frog in Alaska freezes solid every winter, then thaws and hops away. Could you do it for a century? Real science on ice, vitrification (turning to glass), rat and pig kidneys brought back from deep cold, mouse-brain slices that signalled again in 2026, and what we can and can't predict about waking up in 2127. Nobody has ever been frozen and revived: this is a thought experiment, not health advice.
+
+⏱️ Chapters
+0:00 The frog that freezes solid
+0:21 The rules: three miracles
+0:58 The trouble with ice
+1:45 The wood frog's trick
+2:45 Turning to glass
+4:00 A century at −196 °C
+4:58 The wake-up problem
+6:06 Would it still be you?
+7:14 Hello, 2127
+8:19 The twist: it has been done, small
+9:09 Would you skip 100 years?
+
+📚 Sources
+- NPS: Wood frog, Gates of the Arctic: https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm
+- Winter is coming: the future of cryopreservation, BMC Biology 2021: https://link.springer.com/doi/10.1186/s12915-021-00976-8
+- Costanzo et al. 2015, PLoS ONE: https://pmc.ncbi.nlm.nih.gov/articles/PMC4331536
+- PLOS Genetics 2023: https://pmc.ncbi.nlm.nih.gov/articles/PMC10374039/
+- Scientific American: https://www.scientificamerican.com/article/46-000-year-old-worm-possibly-revived-from-siberian-permafrost/
+- Han et al. 2023, Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC10256770
+- University of Minnesota news: https://twin-cities.umn.edu/news-events/first-successful-transplant-functional-cryopreserved-rat-kidney
+- MIT Technology Review, 15 Oct 2026: https://www.technologyreview.com/2026/10/15/1146091/pig-kidneys-that-were-frozen-for-a-year-have-been-brought-back-to-life
+- Embryo Project: Peter Mazur: https://embryo.asu.edu/pages/peter-mazur-1928-2015
+- German et al. 2026, PNAS: https://pmc.ncbi.nlm.nih.gov/articles/PMC12974479
+- FAU Erlangen, March 2026: https://www.fau.eu/2026/03/news/extrem-tiefgekuehlte-hirnregion-kann-nach-auftauen-wieder-elektrische-lernreize-verarbeiten/
+- Zeleznikow-Johnston et al. 2025, PLOS One: https://pmc.ncbi.nlm.nih.gov/articles/PMC12186944/
+- Pew Research on UN World Population Prospects 2024: https://www.pewresearch.org/short-reads/2025/07/09/5-facts-about-how-the-worlds-population-is-expected-to-change-by-2100.md
+- NASA APOD: Swift-Tuttle: https://science.nasa.gov/image-article/apod-2024-august-8-periodic-comet-swift-tuttle/
+- Guinness World Records: https://www.guinnessworldrecords.com/news/2025/8/the-30-year-old-infant-worlds-oldest-baby-born-from-embryo-frozen-in-1994
+- MIT Technology Review: https://www.technologyreview.com/2025/07/29/1120769/exclusive-record-breaking-baby-born-embryo-over-30-years-old/amp/
+
+Narration uses an AI voice. Animation and music are original.
+
+#whatif #humanbody #science
+
+======================================================================
+3. On Venus, Your Air Could Float a House #shorts
+File: short_b12_venus.mp4   Type: Short
+Thumbnail: -   Captions: short_b12_venus.srt
+Tags: Venus, clouds of Venus, floating city, carbon dioxide, lifting gas, Vega balloons, sulfuric acid, NASA, planets, space facts, astronomy, what if, shorts
+
+Description:
+Venus's air is mostly heavy carbon dioxide, so a bubble of ordinary breathable air floats in it like helium does here. At 56 km up it's about 20 °C. The catch is the sulfuric acid.
+
+Full story: "What If You Lived in the Clouds of Venus?" on the channel.
+
+📚 Sources
+- NASA NTRS: HAVOC: https://ntrs.nasa.gov/api/citations/20160006580/downloads/20160006580.pdf
+- NASA NTRS: Venus cities paper: https://ntrs.nasa.gov/api/citations/20205008515/downloads/Venus_cities-AIAA-ASCEND-smaller.pdf
+- NASA Science: Venus facts: https://science.nasa.gov/venus/facts
+- NASA PDS: https://pds-atmospheres.nmsu.edu/data_and_services/atmospheres_data/VENUS/vega.html
+- Vega program: https://en.wikipedia.org/wiki/Vega_program
+
+Narration uses an AI voice. Animation and music are original.
+
+#whatif #space #science #shorts
+
+======================================================================
+4. What If a Day Lasted Longer Than a Year? #shorts
+File: short_b12_longday.mp4   Type: Short
+Thumbnail: -   Captions: short_b12_longday.srt
+Tags: Venus, day longer than a year, length of day, solar day, retrograde rotation, Earth's rotation, sunrise, sunset, climate model, astronomy, space facts, what if, shorts
+
+Description:
+Venus spins once in 243 Earth days but circles the Sun in 225. Because it spins backwards, the next sunrise comes after about 117. Give Earth that rhythm and, by our rough math, you'd get about 58 days of light, then 58 of dark.
+
+Full story: "What If You Lived in the Clouds of Venus?" on the channel.
+
+📚 Sources
+- NASA Science: Venus facts: https://science.nasa.gov/venus/facts
+- Way et al. 2018, Climates of Warm Earth-like Planets I (NASA NTRS): https://ntrs.nasa.gov/api/citations/20180007568/downloads/20180007568.pdf
+
+Narration uses an AI voice. Animation and music are original.
+
+#whatif #space #science #shorts
+
+======================================================================
+5. Frozen Today, Awake in 2127? #shorts
+File: short_b12_frozen.mp4   Type: Short
+Thumbnail: -   Captions: short_b12_frozen.srt
+Tags: frozen for 100 years, vitrification, cryopreservation, suspended animation, frozen kidney, mouse brain, ice crystals, human body, future, 2127, science, what if, shorts
+
+Description:
+Ice would crush your cells, so you'd have to turn to glass instead. It has worked for rat kidneys (2023) and mouse-brain slices (2026), but never for a person.
+
+Full story: "What If You Were Frozen for 100 Years?" on the channel.
+
+📚 Sources
+- Winter is coming: the future of cryopreservation, BMC Biology 2021: https://link.springer.com/doi/10.1186/s12915-021-00976-8
+- Han et al. 2023, Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC10256770
+- University of Minnesota news: https://twin-cities.umn.edu/news-events/first-successful-transplant-functional-cryopreserved-rat-kidney
+- German et al. 2026, PNAS: https://pmc.ncbi.nlm.nih.gov/articles/PMC12974479
+- FAU Erlangen, March 2026: https://www.fau.eu/2026/03/news/extrem-tiefgekuehlte-hirnregion-kann-nach-auftauen-wieder-elektrische-lernreize-verarbeiten/
+
+Narration uses an AI voice. Animation and music are original.
+
+#whatif #humanbody #science #shorts
+
+======================================================================
+6. What If You Could Hibernate All Winter? #shorts
+File: short_b12_hibernate.mp4   Type: Short
+Thumbnail: -   Captions: short_b12_hibernate.srt
+Tags: hibernation, bear hibernation, black bear, arctic ground squirrel, torpor, human hibernation, supercooling, NASA, Mars, winter, human body, science, what if, shorts
+
+Description:
+Black bears go 5 to 7 months without food, water or toilet breaks, at about 14 heartbeats a minute. Arctic ground squirrels cool below freezing without turning to ice. NASA has helped fund that research. No human can hibernate yet.
+
+Full story: "What If You Were Frozen for 100 Years?" on the channel.
+
+📚 Sources
+- University of Alaska Fairbanks via ScienceDaily, Feb 2011: https://www.sciencedaily.com/releases/2011/02/110217141311.htm
+- Tøien et al. 2011, Science: https://pubmed.ncbi.nlm.nih.gov/21330544/
+- NASA: Could NASA's studies on hibernating squirrels help astronauts?: https://www.nasa.gov/humans-in-space/could-nasas-studies-on-hibernating-squirrels-help-astronauts/
+
+Narration uses an AI voice. Animation and music are original.
+
+#whatif #humanbody #science #shorts
+
+======================================================================
+7. What If You Could Fly on Titan? #shorts
+File: short_b12_titan.mp4   Type: Short
+Thumbnail: -   Captions: short_b12_titan.srt
+Tags: Titan, Saturn, Saturn moon, fly on Titan, Dragonfly NASA, methanimine, methane lakes, ALMA, human flight, moons, space facts, astronomy, what if, shorts
+
+Description:
+Saturn's biggest moon has air about four times denser than ours and a seventh of our gravity, so a person with strapped-on wings could flap and fly. In December 2026, astronomers also reported methanimine in its haze: a molecule that can lead to an amino acid, but not evidence of life. The falling speeds are our rough math.
+
+Full story: "What If You Lived in the Clouds of Venus?" on the channel.
+
+📚 Sources
+- The Planetary Society: Dragonfly: https://www.planetary.org/space-missions/dragonfly
+- Universe Today: Environmental factors for humans standing on Titan: https://www.universetoday.com/articles/environmental-factors-for-humans-standing-on-titan
+- Universe Today (26 Dec 2026): https://www.universetoday.com/articles/a-crucial-building-block-for-life-just-turned-up-in-titans-clouds
+- Paper: Detection of CH2NH on Titan: https://iopscience.iop.org/article/10.3847/2041-8213/aec21c
+
+Narration uses an AI voice. Animation and music are original.
+
+#whatif #space #science #shorts
+
+======================================================================
+8. What If Rockets Flew Like Airplanes? #shorts
+File: short_b12_rocket.mp4   Type: Short
+Thumbnail: -   Captions: short_b12_rocket.srt
+Tags: Starship, SpaceX, reusable rocket, booster catch, Starship catch, Flight 16, rocket, spaceflight, space news, orbit, space travel, what if, shorts
+
+Description:
+On 21 and 22 December 2026, a launch tower in Texas caught both halves of SpaceX's Starship on the same flight, which the company calls the first full recovery of an orbital rocket. Neither half has flown again yet. So what if that became normal? Independent video, not affiliated with SpaceX. The 45-minute figure is our rough math.
+
+Full story: "What If You Lived in the Clouds of Venus?" on the channel.
+
+📚 Sources
+- Spaceflight Now: https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/
+- New Atlas: https://newatlas.com/space-systems/spacex-starship-historic-full-orbital-recovery/
+- Universe Today (22 Dec 2026): https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability
+- Quartz (23 Dec 2026): https://qz.com/spacex-starship-flight-16-booster-ship-catch-122326
+
+Narration uses an AI voice. Animation and music are original.
+
+#whatif #space #science #shorts
+
+======================================================================
+9. What If Your Heart Could Regrow Itself? #shorts
+File: short_b12_heart.mp4   Type: Short
+Thumbnail: -   Captions: short_b12_heart.srt
+Tags: heart, heart regeneration, zebrafish, heart muscle cells, cardiomyocytes, CNIC, sarcomere, human body, biology, science news, anatomy, what if, shorts
+
+Description:
+A zebrafish can regrow about a fifth of its heart's main chamber in weeks. Your heart muscle renews only about 1% a year. A study from Spain (CNIC, 27 November 2026) suggests the beating itself holds the cells back. It's early lab work, not a treatment, and this isn't health advice.
+
+Full story: "What If You Were Frozen for 100 Years?" on the channel.
+
+📚 Sources
+- MIT Technology Review: How fish grow new hearts: https://www.technologyreview.com/2010/03/26/122307/how-fish-grow-new-hearts/
+- Scientific American on the 2009 Karolinska study in Science: https://www.scientificamerican.com/blog/news-blog/heart-cells-found-to-regenerate-2009-04-03/
+- Review, PMC4111249: https://pmc.ncbi.nlm.nih.gov/articles/PMC4111249
+- EurekAlert: CNIC release (27 Nov 2026): https://www.eurekalert.org/news-releases/1153459
+- ScienceDaily (26 Dec 2026): https://www.sciencedaily.com/releases/2026/12/261214215231.htm
+
+Narration uses an AI voice. Animation and music are original.
+
+#whatif #humanbody #science #shorts
+
+======================================================================
+10. What If Every Ant Disappeared? #shorts
+File: short_b12_ants.mp4   Type: Short
+Thumbnail: -   Captions: short_b12_ants.srt
+Tags: ants, what if ants disappeared, 20 quadrillion ants, insects, ecosystem, seed dispersal, soil, aphids, farming, nature, Earth, biology, what if, shorts
+
+Description:
+There are about 20 quadrillion ants on Earth, roughly 2.5 million for every person. They carry seeds, help crops, air out the soil and feed other animals. So what happens if they all vanish? Nobody really knows, but here's what would change first.
+
+More what-ifs about our planet on the channel.
+
+📚 Sources
+- Mongabay on the PNAS 2022 study: https://news.mongabay.com/2022/12/how-many-ants-live-on-earth-at-least-20-quadrillion-scientists-say/
+- PNAS 2022 study (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC9546634
+- Lengyel et al. 2010 (abstract page): https://ui.adsabs.harvard.edu/abs/2010PPEES..12...43L
+- Myrmecochory overview: https://en.wikipedia.org/wiki/Myrmecochory
+- Anjos et al. 2022, Proceedings B (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC9382213
+
+Narration uses an AI voice. Animation and music are original.
+
+#whatif #earth #science #shorts
