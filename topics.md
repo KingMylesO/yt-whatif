@@ -55,6 +55,10 @@
 - What If You Lived in the Clouds of Venus? (long; Venus at greatest elongation 3 Jan 2027, NASA NIAC cloud sample study page 18 Dec 2026) — Shorts: On Venus, Your Air Could Float a House; What If a Day Lasted Longer Than a Year? (owner's backlog); What If You Could Fly on Titan? (methanimine, Dec 2026); What If Rockets Flew Like Airplanes? (Starship Flight 16 double catch, 21–22 Dec 2026)
 - What If You Were Frozen for 100 Years? (long; owner's backlog) — Shorts: Frozen Today, Awake in 2127?; What If You Could Hibernate All Winter?; What If Your Heart Could Regrow Itself? (CNIC, 27 Nov 2026); What If Every Ant Disappeared? (owner's backlog)
 
+## Batch 13 (2026-12-28, Monday) — in production
+- What If Another Galaxy Hit the Milky Way? (long) — Shorts: teaser; What If Earth Were Inside a Nebula? (owner's backlog); What If You Could See the Solar Wind?; What If You Never Forgot Anything?
+- What If Earth Stopped Spinning? (long; owner's backlog) — Shorts: teaser; What If Earth Spun Backwards?; What If the Oceans Were Twice as Deep? (owner's backlog); What If Your Windows Grew on Trees?
+
 ## The Crush Files
 - #1 What Your Brain Does When Your Crush Texts Back (Short, made 2026-11-20) — uploaded Unlisted 2026-11-21: https://www.youtube.com/shorts/T460l6IQHBI
 - #2 Why You Blush Around Your Crush (batch 07, 2026-11-27) — https://www.youtube.com/shorts/OjHkAsKYO3k
