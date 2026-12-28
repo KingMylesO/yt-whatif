@@ -1,0 +1,695 @@
+1
+00:00:00,300 --> 00:00:02,261
+You feel like you're sitting still.
+
+2
+00:00:02,261 --> 00:00:02,878
+You're not.
+
+3
+00:00:02,878 --> 00:00:06,408
+The ground under you is racing east, and it's taking you along.
+
+4
+00:00:06,908 --> 00:00:11,020
+At the equator, it does about 1,670 km/h.
+
+5
+00:00:11,020 --> 00:00:13,528
+That's faster than sound.
+
+6
+00:00:14,028 --> 00:00:16,174
+So what if, one day, it simply stopped?
+
+7
+00:00:20,433 --> 00:00:22,242
+We're going to do this twice.
+
+8
+00:00:22,242 --> 00:00:23,864
+First, the impossible way.
+
+9
+00:00:23,864 --> 00:00:26,483
+The whole planet stops in a single second.
+
+10
+00:00:26,983 --> 00:00:31,114
+Then the gentle way, with the spin fading out, like a wheel running down.
+
+11
+00:00:31,614 --> 00:00:33,125
+The first one makes a mess.
+
+12
+00:00:33,125 --> 00:00:35,586
+The second one redraws the map of the world.
+
+13
+00:00:36,086 --> 00:00:37,752
+Neither is about to happen.
+
+14
+00:00:37,752 --> 00:00:41,637
+Spinning things keep spinning, unless something pushes on them.
+
+15
+00:00:41,637 --> 00:00:44,351
+And Earth holds a ridiculous amount of spin.
+
+16
+00:00:44,851 --> 00:00:46,034
+By our rough math,
+
+17
+00:00:46,034 --> 00:00:51,753
+the energy in it matches all the sunlight that hits this planet in almost 39,000 years.
+
+18
+00:00:52,253 --> 00:00:53,332
+So, seatbelts on.
+
+19
+00:00:53,332 --> 00:00:54,664
+Let's pull the brake.
+
+20
+00:00:57,400 --> 00:00:59,821
+Here's the trouble with stopping the ground.
+
+21
+00:00:59,821 --> 00:01:01,142
+Nobody told you to stop.
+
+22
+00:01:01,642 --> 00:01:04,253
+When a bus brakes hard, you lurch forward.
+
+23
+00:01:04,253 --> 00:01:05,247
+Same thing here.
+
+24
+00:01:05,247 --> 00:01:08,231
+Except the bus is a planet, and forward is east.
+
+25
+00:01:08,731 --> 00:01:12,757
+How fast you leave depends on where you're standing.
+
+26
+00:01:12,757 --> 00:01:15,622
+In Singapore, you get the full 1,670.
+
+27
+00:01:16,122 --> 00:01:19,365
+In New York, it's about 1,270.
+
+28
+00:01:19,365 --> 00:01:21,202
+In London, 1,040.
+
+29
+00:01:21,202 --> 00:01:26,823
+In Reykjavik, 730, a little slower than an airliner.
+
+30
+00:01:27,323 --> 00:01:28,595
+The reason is simple.
+
+31
+00:01:28,595 --> 00:01:33,685
+Everyone does one lap a day, but the closer you are to a pole, the shorter your lap.
+
+32
+00:01:34,185 --> 00:01:37,365
+And no, you wouldn't fly off into space.
+
+33
+00:01:37,365 --> 00:01:39,751
+Orbit takes about 28,000 km/h.
+
+34
+00:01:39,751 --> 00:01:42,931
+Your trip is short, and mostly sideways.
+
+35
+00:01:43,767 --> 00:01:47,949
+The air was moving with the ground, too, and it doesn't stop either.
+
+36
+00:01:47,949 --> 00:01:51,824
+Astronomy magazine says the wind would scour the surface clean.
+
+37
+00:01:52,324 --> 00:01:57,505
+The strongest gust ever measured, outside a tornado, was 408 km/h.
+
+38
+00:01:57,505 --> 00:02:01,588
+At the equator, this would be about four times that.
+
+39
+00:02:02,088 --> 00:02:03,296
+Then comes the sea.
+
+40
+00:02:03,296 --> 00:02:04,696
+It keeps sliding east,
+
+41
+00:02:04,696 --> 00:02:08,703
+so it piles up against the west coasts of the Americas, Europe,
+
+42
+00:02:08,703 --> 00:02:09,403
+and Africa.
+
+43
+00:02:09,903 --> 00:02:11,266
+So who has the best day?
+
+44
+00:02:11,266 --> 00:02:13,311
+Probably the crew at the South Pole.
+
+45
+00:02:13,811 --> 00:02:17,059
+Right at the Pole, the ground isn't racing anywhere.
+
+46
+00:02:17,059 --> 00:02:19,433
+It just turns on the spot, once a day.
+
+47
+00:02:19,433 --> 00:02:22,244
+When it stops, a cup of tea stays in its cup.
+
+48
+00:02:22,744 --> 00:02:25,461
+They'd still have some strange weather on the way.
+
+49
+00:02:25,461 --> 00:02:29,755
+But at first, they might only notice that the Sun has stopped circling the sky.
+
+50
+00:02:32,500 --> 00:02:32,913
+Right.
+
+51
+00:02:32,913 --> 00:02:35,048
+Let's rewind, and do it nicely.
+
+52
+00:02:35,048 --> 00:02:38,148
+This time, the spin fades away over 30 years.
+
+53
+00:02:38,648 --> 00:02:40,246
+You'd never feel the brakes.
+
+54
+00:02:40,246 --> 00:02:45,039
+By our rough math, it's millions of times gentler than a car stopping at the lights.
+
+55
+00:02:45,539 --> 00:02:47,146
+But you'd notice the days.
+
+56
+00:02:47,146 --> 00:02:48,752
+First, they last 30 hours.
+
+57
+00:02:48,752 --> 00:02:49,494
+Then a week.
+
+58
+00:02:49,494 --> 00:02:51,162
+Then the calendar gives up.
+
+59
+00:02:51,662 --> 00:02:55,222
+When the spin hits zero, one day lasts exactly one year.
+
+60
+00:02:55,222 --> 00:02:58,845
+About six months of light, then about six months of dark.
+
+61
+00:02:59,345 --> 00:03:01,177
+And here's the strange part.
+
+62
+00:03:01,177 --> 00:03:03,139
+The Sun now rises in the west.
+
+63
+00:03:03,139 --> 00:03:06,803
+The only motion left is Earth's own trip around the Sun.
+
+64
+00:03:07,303 --> 00:03:08,701
+The stars freeze as well.
+
+65
+00:03:08,701 --> 00:03:12,279
+Whatever is over your house at that moment stays there for good.
+
+66
+00:03:12,779 --> 00:03:14,628
+One place would barely notice.
+
+67
+00:03:14,628 --> 00:03:17,833
+The South Pole already gets just one sunrise a year.
+
+68
+00:03:17,833 --> 00:03:20,360
+Nobody there would even need a new clock.
+
+69
+00:03:23,100 --> 00:03:25,011
+But the sky isn't the big story.
+
+70
+00:03:25,011 --> 00:03:25,966
+Watch the water.
+
+71
+00:03:26,466 --> 00:03:28,729
+Spinning throws things outwards.
+
+72
+00:03:28,729 --> 00:03:30,639
+It even lifts you a little.
+
+73
+00:03:30,639 --> 00:03:36,084
+At the equator, a 70-kilo person would weigh about 240 grams more without it.
+
+74
+00:03:36,584 --> 00:03:38,545
+It lifted the whole planet, too.
+
+75
+00:03:38,545 --> 00:03:43,631
+The equator sits about 21 kilometres farther from Earth's centre than the poles do.
+
+76
+00:03:44,131 --> 00:03:45,664
+And it heaps up the sea.
+
+77
+00:03:45,664 --> 00:03:48,475
+Witold Fraczek, at the mapping company Esri,
+
+78
+00:03:48,475 --> 00:03:52,052
+puts that bulge of water at about eight kilometres high.
+
+79
+00:03:52,052 --> 00:03:55,310
+Take the spin away, and it slides toward the poles.
+
+80
+00:03:55,810 --> 00:03:57,753
+He modelled where it would go.
+
+81
+00:03:57,753 --> 00:04:00,992
+First, it creeps over northern Canada and Siberia.
+
+82
+00:04:00,992 --> 00:04:04,554
+Then it takes nearly all of Canada, Europe, and Russia.
+
+83
+00:04:04,554 --> 00:04:06,886
+In the south, Antarctica goes under.
+
+84
+00:04:07,386 --> 00:04:09,269
+Meanwhile, the tropics drain.
+
+85
+00:04:09,269 --> 00:04:13,489
+The seafloor rises out of the waves, and land joins up with land.
+
+86
+00:04:13,989 --> 00:04:16,673
+In the end, there's one giant continent,
+
+87
+00:04:16,673 --> 00:04:21,170
+wrapped around the middle of the planet, with an ocean at each end.
+
+88
+00:04:21,170 --> 00:04:22,445
+The two never meet.
+
+89
+00:04:22,445 --> 00:04:25,666
+The northern one sits about 1,400 metres higher.
+
+90
+00:04:26,166 --> 00:04:28,823
+Quick favour, while the planet's standing still.
+
+91
+00:04:28,823 --> 00:04:31,479
+If you're enjoying this, hit like and subscribe.
+
+92
+00:04:31,479 --> 00:04:33,029
+It really helps the channel.
+
+93
+00:04:33,867 --> 00:04:35,685
+You could walk around the world.
+
+94
+00:04:35,685 --> 00:04:40,346
+You'd only have to dodge the deepest trenches, which would still hold inland seas.
+
+95
+00:04:40,846 --> 00:04:43,005
+But don't pack for the beach.
+
+96
+00:04:43,005 --> 00:04:45,164
+Mount Chimborazo, in Ecuador,
+
+97
+00:04:45,164 --> 00:04:49,632
+would stand more than 13,600 metres above the new sea level.
+
+98
+00:04:50,132 --> 00:04:51,218
+By the same sums,
+
+99
+00:04:51,218 --> 00:04:56,009
+an old beach town on the equator ends up about seven kilometres in the sky.
+
+100
+00:04:56,009 --> 00:04:58,373
+That's higher than Everest base camp.
+
+101
+00:04:58,873 --> 00:05:00,786
+And the air would follow the water.
+
+102
+00:05:00,786 --> 00:05:05,215
+By our rough math, the tropics would keep less than half the air they have today.
+
+103
+00:05:05,715 --> 00:05:09,198
+So the comfortable places are two thin coastlines.
+
+104
+00:05:09,198 --> 00:05:14,005
+One runs near today's Mediterranean, and one near southern Australia.
+
+105
+00:05:14,005 --> 00:05:15,886
+In between is mountain air.
+
+106
+00:05:15,886 --> 00:05:17,558
+Beyond them is open sea.
+
+107
+00:05:20,300 --> 00:05:21,407
+Now, the weather.
+
+108
+00:05:21,407 --> 00:05:24,401
+Today, Earth's spin bends moving air sideways.
+
+109
+00:05:24,401 --> 00:05:28,568
+That's the Coriolis effect, and it's what makes hurricanes turn.
+
+110
+00:05:29,068 --> 00:05:30,234
+No spin, no bend.
+
+111
+00:05:30,234 --> 00:05:31,469
+So, no hurricanes.
+
+112
+00:05:31,469 --> 00:05:33,664
+You can cancel the whole season.
+
+113
+00:05:33,664 --> 00:05:35,105
+That's the good news.
+
+114
+00:05:35,605 --> 00:05:37,560
+The bad news is the temperature.
+
+115
+00:05:37,560 --> 00:05:40,004
+Six months of sunshine bakes the ground.
+
+116
+00:05:40,004 --> 00:05:42,082
+Six months of darkness freezes it.
+
+117
+00:05:42,582 --> 00:05:44,787
+The wind would try to even things out,
+
+118
+00:05:44,787 --> 00:05:47,688
+carrying heat from the day side to the night side.
+
+119
+00:05:47,688 --> 00:05:49,835
+How well it would work, nobody knows.
+
+120
+00:05:50,335 --> 00:05:51,761
+So could you live there?
+
+121
+00:05:51,761 --> 00:05:53,306
+Maybe, if you kept moving.
+
+122
+00:05:53,306 --> 00:05:54,198
+At the equator,
+
+123
+00:05:54,198 --> 00:05:58,298
+sunset would creep along at about four and a half kilometres an hour.
+
+124
+00:05:58,798 --> 00:05:59,989
+That's walking pace.
+
+125
+00:05:59,989 --> 00:06:02,549
+You could live in one long, golden evening.
+
+126
+00:06:02,549 --> 00:06:04,930
+You'd just never be allowed to sit down.
+
+127
+00:06:05,767 --> 00:06:08,986
+Then there's a question that scientists still argue about.
+
+128
+00:06:08,986 --> 00:06:11,040
+Would Earth lose its magnetic shield?
+
+129
+00:06:11,540 --> 00:06:15,140
+The field comes from molten metal, churning in the outer core.
+
+130
+00:06:15,140 --> 00:06:18,509
+And it's mostly heat that does the churning, not the spin.
+
+131
+00:06:19,009 --> 00:06:20,799
+But the spin keeps it tidy.
+
+132
+00:06:20,799 --> 00:06:24,312
+It lines up the swirls, so their fields add together.
+
+133
+00:06:24,312 --> 00:06:28,688
+Without it, one NASA scientist explains, they'd mostly cancel out.
+
+134
+00:06:29,188 --> 00:06:31,876
+So the big, tidy shield would probably go.
+
+135
+00:06:31,876 --> 00:06:34,501
+Put that one down as likely, not certain.
+
+136
+00:06:37,267 --> 00:06:38,420
+And now, the twist.
+
+137
+00:06:38,420 --> 00:06:40,604
+Earth's spin really is being stolen.
+
+138
+00:06:40,604 --> 00:06:42,243
+You've even seen the thief.
+
+139
+00:06:42,743 --> 00:06:43,639
+It's the Moon.
+
+140
+00:06:43,639 --> 00:06:48,186
+Its gravity raises the tides, and the tides drag on the turning planet.
+
+141
+00:06:48,186 --> 00:06:52,605
+Every century, the day gets about two thousandths of a second longer.
+
+142
+00:06:53,105 --> 00:06:54,858
+The stolen spin isn't lost.
+
+143
+00:06:54,858 --> 00:06:58,558
+It goes to the Moon, which uses it to drift away from us,
+
+144
+00:06:58,558 --> 00:07:00,766
+by nearly four centimetres a year.
+
+145
+00:07:01,266 --> 00:07:03,800
+So will the Moon stop us completely?
+
+146
+00:07:03,800 --> 00:07:04,011
+No.
+
+147
+00:07:04,011 --> 00:07:08,869
+The drag fades once Earth turns only as fast as the Moon goes around.
+
+148
+00:07:08,869 --> 00:07:13,446
+Then the two lock together, with a day about 47 of our days long.
+
+149
+00:07:13,946 --> 00:07:17,259
+From one half of Earth, the Moon would hang in the sky forever.
+
+150
+00:07:17,259 --> 00:07:19,731
+From the other half, you'd never see it at all.
+
+151
+00:07:20,231 --> 00:07:22,217
+Except we'd never get that far.
+
+152
+00:07:22,217 --> 00:07:26,960
+In about a billion years, the brightening Sun should boil the oceans away.
+
+153
+00:07:26,960 --> 00:07:29,524
+Without them, most of the drag goes too.
+
+154
+00:07:29,524 --> 00:07:31,767
+The Sun runs out of patience first.
+
+155
+00:07:32,633 --> 00:07:35,719
+Lately, though, Earth has been teasing us.
+
+156
+00:07:35,719 --> 00:07:39,465
+Since about 2020, it has actually sped up a little.
+
+157
+00:07:39,465 --> 00:07:43,872
+In July 2025, some days ended more than a millisecond early.
+
+158
+00:07:44,372 --> 00:07:45,986
+The Moon hasn't let go.
+
+159
+00:07:45,986 --> 00:07:49,987
+A study in Nature, in 2026, says slow wobbles in the day,
+
+160
+00:07:49,987 --> 00:07:55,039
+over about 70 years, come from the inner core tugging on the rock above.
+
+161
+00:07:55,539 --> 00:07:59,680
+That was a real headache for the people who run the world's clocks.
+
+162
+00:07:59,680 --> 00:08:03,882
+For decades, they'd added leap seconds, to wait for a slowing Earth.
+
+163
+00:08:03,882 --> 00:08:05,797
+Now they faced taking one away.
+
+164
+00:08:06,297 --> 00:08:08,145
+Nobody had ever tried that.
+
+165
+00:08:08,145 --> 00:08:11,908
+So in October 2026, they voted to drop the leap second,
+
+166
+00:08:11,908 --> 00:08:15,055
+and let clocks drift by up to an hour instead.
+
+167
+00:08:15,055 --> 00:08:18,681
+The next fix may not be needed for hundreds of years.
+
+168
+00:08:19,533 --> 00:08:24,301
+So the next time you feel like you're sitting still, remember what you're riding.
+
+169
+00:08:24,301 --> 00:08:27,362
+A wheel that has been turning for 4.5 billion years.
+
+170
+00:08:27,862 --> 00:08:29,648
+It's the reason you get mornings.
+
+171
+00:08:29,648 --> 00:08:32,192
+It's even the reason the sea stays where it is.
+
+172
+00:08:32,692 --> 00:08:34,990
+But if it did stop, where would you live?
+
+173
+00:08:34,990 --> 00:08:38,800
+The northern shore, the southern shore, or walking after the sunset?
+
+174
+00:08:38,800 --> 00:08:40,144
+Tell me in the comments.

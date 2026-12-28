@@ -1,0 +1,667 @@
+1
+00:00:00,300 --> 00:00:06,234
+Right now, another galaxy is moving toward ours at about 400,000 kilometres an hour.
+
+2
+00:00:06,734 --> 00:00:09,087
+It carries hundreds of billions of stars.
+
+3
+00:00:09,087 --> 00:00:12,474
+And if it arrives, almost none of them will hit each other.
+
+4
+00:00:12,974 --> 00:00:14,712
+So what would you actually see?
+
+5
+00:00:14,712 --> 00:00:17,010
+What if another galaxy hit the Milky Way?
+
+6
+00:00:23,167 --> 00:00:24,364
+First, the news.
+
+7
+00:00:24,364 --> 00:00:26,608
+On the 16th of December, 2026,
+
+8
+00:00:26,608 --> 00:00:32,966
+two astronomers published a new look at the last time a big galaxy crashed into ours.
+
+9
+00:00:33,466 --> 00:00:37,506
+Matthew Orkney and Chervin Laporte compared how old stars move,
+
+10
+00:00:37,506 --> 00:00:41,931
+measured by the Gaia spacecraft, with their ages and their chemistry.
+
+11
+00:00:42,431 --> 00:00:44,206
+Their story goes like this.
+
+12
+00:00:44,206 --> 00:00:49,137
+About 11 billion years ago, a smaller galaxy fell into the young Milky Way.
+
+13
+00:00:49,137 --> 00:00:52,292
+It set off a burst of new stars near the middle,
+
+14
+00:00:52,292 --> 00:00:54,988
+which lasted a few hundred million years.
+
+15
+00:00:55,488 --> 00:00:56,874
+Also this December,
+
+16
+00:00:56,874 --> 00:01:02,565
+the team behind NASA's Chandra X-ray telescope reported two giant black holes,
+
+17
+00:01:02,565 --> 00:01:04,534
+just 570 light-years apart.
+
+18
+00:01:04,534 --> 00:01:09,277
+They suspect that two galaxies merged, and brought them together.
+
+19
+00:01:09,777 --> 00:01:11,736
+So galaxies really do collide.
+
+20
+00:01:11,736 --> 00:01:13,761
+Let's get you a front-row seat.
+
+21
+00:01:13,761 --> 00:01:14,414
+The rules:
+
+22
+00:01:14,414 --> 00:01:17,288
+you live forever, your chair is comfortable,
+
+23
+00:01:17,288 --> 00:01:20,032
+and when scientists disagree, I'll say so.
+
+24
+00:01:22,767 --> 00:01:25,273
+Our nearest big neighbour is Andromeda.
+
+25
+00:01:25,273 --> 00:01:27,458
+It's 2.5 million light-years away.
+
+26
+00:01:27,458 --> 00:01:30,864
+On a dark night, you can find it without a telescope.
+
+27
+00:01:30,864 --> 00:01:33,178
+It looks like a small, faint smudge.
+
+28
+00:01:33,678 --> 00:01:38,465
+In 2012, NASA said our galaxy was destined for a head-on collision,
+
+29
+00:01:38,465 --> 00:01:40,680
+about 4 billion years from now.
+
+30
+00:01:40,680 --> 00:01:42,824
+For years, that was the story.
+
+31
+00:01:43,324 --> 00:01:47,013
+Then in 2025, a team led by Till Sawala tried again,
+
+32
+00:01:47,013 --> 00:01:48,716
+with newer measurements,
+
+33
+00:01:48,716 --> 00:01:52,334
+and with the pull of two smaller galaxies included.
+
+34
+00:01:52,834 --> 00:01:53,541
+The answer?
+
+35
+00:01:53,541 --> 00:01:54,827
+Roughly a coin flip.
+
+36
+00:01:54,827 --> 00:01:59,263
+About a 50 percent chance that we merge in the next 10 billion years.
+
+37
+00:01:59,263 --> 00:02:01,513
+Half of the futures end in a crash.
+
+38
+00:02:01,513 --> 00:02:03,828
+The other half end in a polite wave.
+
+39
+00:02:04,328 --> 00:02:06,295
+The problem is sideways motion.
+
+40
+00:02:06,295 --> 00:02:09,086
+We know how fast Andromeda is coming closer.
+
+41
+00:02:09,086 --> 00:02:12,322
+We're less sure how fast it's drifting to the side.
+
+42
+00:02:12,322 --> 00:02:15,749
+And a small difference turns a crash into a near miss.
+
+43
+00:02:16,249 --> 00:02:17,662
+So let's flip that coin.
+
+44
+00:02:17,662 --> 00:02:19,547
+And let's say it lands on crash.
+
+45
+00:02:22,300 --> 00:02:25,293
+Except Andromeda isn't first in line.
+
+46
+00:02:25,293 --> 00:02:28,530
+A smaller galaxy is already much closer.
+
+47
+00:02:28,530 --> 00:02:33,303
+The Large Magellanic Cloud, about 163,000 light-years away.
+
+48
+00:02:33,803 --> 00:02:37,593
+From the southern half of the world, you can see it with your own eyes.
+
+49
+00:02:37,593 --> 00:02:40,156
+It looks like a torn-off piece of the Milky Way.
+
+50
+00:02:40,656 --> 00:02:45,637
+A Durham University team estimated that it could hit us in about 2 billion years.
+
+51
+00:02:45,637 --> 00:02:48,219
+That's well before Andromeda could arrive.
+
+52
+00:02:48,719 --> 00:02:52,595
+That could wake up the black hole in the middle of our galaxy.
+
+53
+00:02:52,595 --> 00:02:56,284
+With fresh gas to eat, it might grow up to 10 times bigger,
+
+54
+00:02:56,284 --> 00:02:57,972
+and fire out powerful jets.
+
+55
+00:02:58,472 --> 00:03:01,500
+The team doesn't expect those jets to hurt Earth.
+
+56
+00:03:01,500 --> 00:03:07,062
+But they do give a small chance that the whole Solar System gets kicked out of the galaxy.
+
+57
+00:03:07,062 --> 00:03:07,927
+Pack a jumper.
+
+58
+00:03:08,427 --> 00:03:13,288
+And a third galaxy, the Sagittarius dwarf, is being pulled apart right now.
+
+59
+00:03:13,288 --> 00:03:16,852
+Its stars are already strung around us in long ribbons.
+
+60
+00:03:19,600 --> 00:03:20,944
+Now, the main event.
+
+61
+00:03:20,944 --> 00:03:23,967
+These dates come from NASA's 2012 simulation,
+
+62
+00:03:23,967 --> 00:03:26,923
+and they only count if the crash goes ahead.
+
+63
+00:03:27,423 --> 00:03:31,104
+Two billion years from now, Andromeda is clearly bigger.
+
+64
+00:03:31,104 --> 00:03:34,259
+A soft, glowing oval, hanging over the rooftops.
+
+65
+00:03:34,759 --> 00:03:37,817
+At 3.75 billion years, it fills your view.
+
+66
+00:03:37,817 --> 00:03:42,769
+A second Milky Way, standing up on its edge, crossing the first one.
+
+67
+00:03:43,269 --> 00:03:44,412
+One small problem.
+
+68
+00:03:44,412 --> 00:03:46,635
+Earth won't look like home by then.
+
+69
+00:03:46,635 --> 00:03:51,209
+The Sun gets slowly brighter as it ages, and in roughly a billion years,
+
+70
+00:03:51,209 --> 00:03:53,368
+it may be too hot here for oceans.
+
+71
+00:03:53,368 --> 00:03:56,290
+So you're watching from a very good spaceship.
+
+72
+00:03:56,790 --> 00:03:58,398
+It's a slow show, too.
+
+73
+00:03:58,398 --> 00:04:03,440
+The Sun needs roughly 230 million years to go around our galaxy once.
+
+74
+00:04:03,440 --> 00:04:05,486
+Call that one galactic year.
+
+75
+00:04:05,486 --> 00:04:10,528
+By our rough math, the wall of stars is about 16 galactic years away.
+
+76
+00:04:13,267 --> 00:04:14,640
+Then the two discs meet.
+
+77
+00:04:14,640 --> 00:04:18,415
+Hundreds of billions of stars, flying straight through each other.
+
+78
+00:04:18,415 --> 00:04:20,132
+And almost none of them touch.
+
+79
+00:04:20,632 --> 00:04:21,423
+Here's why.
+
+80
+00:04:21,423 --> 00:04:23,723
+Shrink the Sun down to a marble.
+
+81
+00:04:23,723 --> 00:04:29,331
+By our rough math, the next star is another marble, about 290 kilometres away.
+
+82
+00:04:29,331 --> 00:04:32,639
+That's a three-hour drive between two marbles.
+
+83
+00:04:33,139 --> 00:04:34,829
+So a galaxy is mostly gaps.
+
+84
+00:04:34,829 --> 00:04:38,897
+Two of them can slide through each other like two swarms of bees.
+
+85
+00:04:39,397 --> 00:04:40,682
+The gas is different.
+
+86
+00:04:40,682 --> 00:04:44,905
+The clouds between the stars are enormous, and those really do crash.
+
+87
+00:04:44,905 --> 00:04:48,638
+They squeeze together, collapse, and light up with new stars.
+
+88
+00:04:49,138 --> 00:04:52,043
+Like and subscribe if you'd pull up a chair for this.
+
+89
+00:04:52,043 --> 00:04:53,524
+It helps the channel a lot.
+
+90
+00:04:54,024 --> 00:04:58,993
+In NASA's pictures, the sky around 3.9 billion years from now is ablaze.
+
+91
+00:04:58,993 --> 00:05:02,789
+Pink clouds, and young blue stars, everywhere you look.
+
+92
+00:05:03,289 --> 00:05:05,757
+And the biggest young stars die quickly.
+
+93
+00:05:05,757 --> 00:05:08,225
+So you'd expect more supernovas as well.
+
+94
+00:05:08,225 --> 00:05:11,927
+It's a fireworks show, and it goes on for millions of years.
+
+95
+00:05:11,927 --> 00:05:15,321
+From your chair, though, it would look perfectly still.
+
+96
+00:05:15,321 --> 00:05:18,345
+A human lifetime is far too short to see it move.
+
+97
+00:05:21,100 --> 00:05:23,023
+So what happens to the Sun?
+
+98
+00:05:23,023 --> 00:05:23,877
+It survives.
+
+99
+00:05:23,877 --> 00:05:26,227
+But it has to change its address.
+
+100
+00:05:26,227 --> 00:05:30,285
+Today, you live about 26,000 light-years from the centre,
+
+101
+00:05:30,285 --> 00:05:32,208
+in a quiet suburb of stars.
+
+102
+00:05:32,708 --> 00:05:34,908
+Gravity scrambles all the orbits.
+
+103
+00:05:34,908 --> 00:05:40,041
+NASA's simulations suggest the Sun gets thrown into a new part of the galaxy,
+
+104
+00:05:40,041 --> 00:05:43,307
+probably much farther from the centre than today.
+
+105
+00:05:43,807 --> 00:05:47,720
+Both discs get pulled out into long, curved tails of stars.
+
+106
+00:05:47,720 --> 00:05:50,903
+We already see tails like that on real galaxies.
+
+107
+00:05:50,903 --> 00:05:53,423
+One famous pair is nicknamed the Mice.
+
+108
+00:05:53,923 --> 00:05:55,012
+And your planets?
+
+109
+00:05:55,012 --> 00:06:00,010
+NASA says that Earth and the Solar System are in no danger of being destroyed.
+
+110
+00:06:00,010 --> 00:06:02,636
+The planets just come along for the ride.
+
+111
+00:06:02,636 --> 00:06:06,032
+The same huge gaps that save the stars save you, too.
+
+112
+00:06:06,532 --> 00:06:07,667
+There is a catch.
+
+113
+00:06:07,667 --> 00:06:12,477
+In about 5 billion years, the Sun starts to run out of fuel in its core,
+
+114
+00:06:12,477 --> 00:06:14,347
+and swells into a red giant.
+
+115
+00:06:14,347 --> 00:06:16,551
+So we'd survive the galaxy crash.
+
+116
+00:06:16,551 --> 00:06:19,156
+It's our own star that has other plans.
+
+117
+00:06:21,900 --> 00:06:27,293
+In the middle of the Milky Way sits a black hole as heavy as about 4 million Suns.
+
+118
+00:06:27,293 --> 00:06:30,713
+Andromeda's is far bigger, at more than 100 million.
+
+119
+00:06:31,213 --> 00:06:35,213
+When two galaxies merge, their black holes sink toward the centre.
+
+120
+00:06:35,213 --> 00:06:39,637
+They circle each other, and passing stars steal a little of their energy,
+
+121
+00:06:39,637 --> 00:06:41,092
+so the two creep closer.
+
+122
+00:06:41,092 --> 00:06:43,031
+In the end, they can become one.
+
+123
+00:06:43,531 --> 00:06:45,703
+That's why the Chandra pair matters.
+
+124
+00:06:45,703 --> 00:06:49,383
+We see it as it was about 2 billion years after the Big Bang,
+
+125
+00:06:49,383 --> 00:06:52,822
+and it's the closest confirmed pair from that early time.
+
+126
+00:06:53,322 --> 00:06:56,844
+Yet even there, the two aren't locked together by gravity.
+
+127
+00:06:56,844 --> 00:07:01,094
+The researchers say the whole merger could take about 2 billion years.
+
+128
+00:07:01,094 --> 00:07:03,280
+Nothing in this story is in a hurry.
+
+129
+00:07:03,780 --> 00:07:08,510
+When a pair like that finally joins, it sends ripples through space itself.
+
+130
+00:07:08,510 --> 00:07:09,771
+Gravitational waves.
+
+131
+00:07:09,771 --> 00:07:11,411
+You wouldn't feel a thing.
+
+132
+00:07:11,911 --> 00:07:17,472
+And 7 billion years from now, in NASA's simulation, the spiral arms are gone.
+
+133
+00:07:17,472 --> 00:07:19,711
+No silver river across the sky.
+
+134
+00:07:19,711 --> 00:07:23,827
+Just one huge, smooth ball of stars, with a bright heart.
+
+135
+00:07:23,827 --> 00:07:26,355
+Some astronomers call it Milkomeda.
+
+136
+00:07:27,200 --> 00:07:28,366
+But here's the twist.
+
+137
+00:07:28,366 --> 00:07:30,644
+What if another galaxy hit the Milky Way?
+
+138
+00:07:30,644 --> 00:07:32,643
+You're already living in the answer.
+
+139
+00:07:33,143 --> 00:07:37,235
+That small galaxy from 11 billion years ago has a name.
+
+140
+00:07:37,235 --> 00:07:38,947
+Gaia-Sausage-Enceladus.
+
+141
+00:07:38,947 --> 00:07:39,914
+Yes, sausage.
+
+142
+00:07:39,914 --> 00:07:45,048
+Its stars were spotted in 2018, because they still move in a strange,
+
+143
+00:07:45,048 --> 00:07:46,387
+stretched-out way.
+
+144
+00:07:46,887 --> 00:07:48,018
+They never left.
+
+145
+00:07:48,018 --> 00:07:52,188
+One study lists 25 bright stars that possibly came from it,
+
+146
+00:07:52,188 --> 00:07:54,379
+all within reach of binoculars.
+
+147
+00:07:54,879 --> 00:07:56,106
+How can anyone tell?
+
+148
+00:07:56,106 --> 00:07:57,823
+Stars keep a kind of memory.
+
+149
+00:07:57,823 --> 00:08:02,422
+Where a star was born is written in its chemistry, and in the way it moves.
+
+150
+00:08:02,422 --> 00:08:05,979
+That's how astronomers can tell an immigrant from a local.
+
+151
+00:08:06,479 --> 00:08:08,922
+And you may not even need binoculars.
+
+152
+00:08:08,922 --> 00:08:12,091
+From the tropics or the south, under a dark sky,
+
+153
+00:08:12,091 --> 00:08:14,996
+look for a fuzzy star called Omega Centauri.
+
+154
+00:08:14,996 --> 00:08:17,637
+It's really a ball of millions of stars.
+
+155
+00:08:17,637 --> 00:08:21,466
+The new study suggests it's the heart of that lost galaxy.
+
+156
+00:08:21,966 --> 00:08:23,256
+That isn't proven yet.
+
+157
+00:08:23,256 --> 00:08:27,361
+But if they're right, you can look up, with nothing but your own eyes,
+
+158
+00:08:27,361 --> 00:08:29,413
+and see the core of another galaxy.
+
+159
+00:08:29,413 --> 00:08:31,172
+It's been here the whole time.
+
+160
+00:08:31,672 --> 00:08:34,683
+So the Milky Way wasn't just hit by other galaxies.
+
+161
+00:08:34,683 --> 00:08:36,159
+It's partly made of them.
+
+162
+00:08:36,159 --> 00:08:40,468
+On any clear night, some of the stars above you were born somewhere else.
+
+163
+00:08:41,333 --> 00:08:45,747
+So if another galaxy hits us, the sky lights up, the Sun moves house,
+
+164
+00:08:45,747 --> 00:08:47,410
+and almost no stars touch.
+
+165
+00:08:47,410 --> 00:08:51,951
+It's less like a car crash, and more like two crowds becoming one city.
+
+166
+00:08:52,451 --> 00:08:55,959
+Which would you rather watch, the wall of stars, or the fireworks?
+
+167
+00:08:55,959 --> 00:08:57,234
+Tell me in the comments.
