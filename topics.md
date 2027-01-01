@@ -59,8 +59,10 @@
 - What If Another Galaxy Hit the Milky Way? (long; Gaia-Sausage-Enceladus merger study, 16 Dec 2026; Chandra's closest early black hole pair, Dec 2026) — Shorts: Two Galaxies Collide. Almost No Stars Touch.; What If Earth Were Inside a Nebula? (owner's backlog); What If You Could See the Solar Wind? (NASA PUNCH, 9 Dec 2026); What If You Never Forgot Anything? (Nature Neuroscience, Dec 2026)
 - What If Earth Stopped Spinning? (long; owner's backlog) — Shorts: If Earth Stopped Spinning, the Oceans Would Leave; What If Earth Spun Backwards? (Mikolajewicz et al. 2018); What If Your Windows Grew on Trees? (transparent wood, Nov–Dec 2026); What If Earth Had Twice as Much Ocean? (owner's backlog)
 
-## Batch 14 (2027-01-01, Friday) — IN PRODUCTION
-- What If Mars Is Alive Right Now? (long; Dec 2026 Mars-life papers) · What If It Never Stopped Raining? (long; owner's backlog) · Shorts: no spacesuit on Mars, diamond rain, the eclipse that never ends (2 Aug 2027), swapping your mitochondria (NASA NIAC Phase II, Dec 2026) · Crush Files #6 (forgetting words), #7 (love at first sight)
+## Batch 14 (2027-01-01, Friday) — all 10 uploaded Unlisted with the channel's own uploader on 2027-01-01 (~02:45 WAT)
+- What If Mars Is Alive Right Now? (long; Schulze-Makuch & Finster, PNAS Nexus, Dec 2026; Mars opposition 19 Feb 2027) — Shorts: If Mars Is Alive, It's Asleep; What If You Stepped Onto Mars Without a Spacesuit?; What If You Could Swap Your Cells' Batteries? (NASA MitoMars Phase II, 18 Dec 2026)
+- What If It Never Stopped Raining? (long; owner's backlog) — Shorts: It Starts Raining Tonight and Never Stops; What If It Rained Diamonds?; What If the Eclipse Never Ended? (total solar eclipse, 2 Aug 2027)
+- The Crush Files #6 Why You Forget Words Around Your Crush; #7 Is Love at First Sight Real?
 
 ## The Crush Files
 - #1 What Your Brain Does When Your Crush Texts Back (Short, made 2026-11-20) — uploaded Unlisted 2026-11-21: https://www.youtube.com/shorts/T460l6IQHBI
@@ -68,11 +70,13 @@
 - #3 Why Your Crush Gives You Butterflies (batch 07, 2026-11-27) — https://www.youtube.com/shorts/nNvo9tk5v4E
 - #4 Do Your Pupils Grow When You See Your Crush? (batch 11, 2026-12-25) — https://www.youtube.com/shorts/HAvmckuGEYw
 - #5 Why You Can't Stop Thinking About Your Crush (batch 11, 2026-12-25) — https://www.youtube.com/shorts/fWkbVHSoRN8
+- #6 Why You Forget Words Around Your Crush (batch 14, 2027-01-01) — https://www.youtube.com/shorts/8ixOd9yK0hI
+- #7 Is Love at First Sight Real? (batch 14, 2027-01-01) — https://www.youtube.com/shorts/1SKP95h5d14
 
 # Crush Files backlog (Kai, 3D-world/2D-character style; use 2 per run, never repeat)
-~~Butterflies in your stomach (adrenaline, gut blood flow)~~ (used: #3, 2026-11-27) · ~~Why you blush around your crush~~ (used: #2, 2026-11-27) · Your heart rate when they walk in · ~~What your brain does when they text back (dopamine, reward)~~ (used: #1, 2026-11-20) · ~~Why you can't stop thinking about them~~ (used: #5, 2026-12-25) · Why you get clumsy and forget words · Why time flies when you're together · ~~Do your pupils really grow when you see them?~~ (used: #4, 2026-12-25) · Is love at first sight real? · Why rejection literally hurts (social pain studies) · Why you replay every conversation at 3 a.m. · Why a crush's voice sounds different · Why you notice their name everywhere (attention bias) · Why crushes fade · The science of a first-text panic
+~~Butterflies in your stomach (adrenaline, gut blood flow)~~ (used: #3, 2026-11-27) · ~~Why you blush around your crush~~ (used: #2, 2026-11-27) · Your heart rate when they walk in · ~~What your brain does when they text back (dopamine, reward)~~ (used: #1, 2026-11-20) · ~~Why you can't stop thinking about them~~ (used: #5, 2026-12-25) · ~~Why you get clumsy and forget words~~ (used: #6, 2027-01-01) · Why time flies when you're together · ~~Do your pupils really grow when you see them?~~ (used: #4, 2026-12-25) · ~~Is love at first sight real?~~ (used: #7, 2027-01-01) · Why rejection literally hurts (social pain studies) · Why you replay every conversation at 3 a.m. · Why a crush's voice sounds different · Why you notice their name everywhere (attention bias) · Why crushes fade · The science of a first-text panic
 
 # Backlog (owner's ideas, use first)
 Space: ~~Earth stopped spinning~~ (batch 13) · falling into Jupiter · ~~a rogue planet enters the Solar System~~ (batch 11 Short) · ~~a moon with its own moon ("moonmoons")~~ (batch 07 Short) · Earth orbiting two suns · ~~a day longer than a year, like Venus~~ (batch 12 Short) · ~~Earth inside a nebula~~ (batch 13 Short)
-Earth: it never stopped raining · ~~every volcano erupted at once~~ (batch 07) · ~~oceans twice as deep~~ (batch 13 Short) · ~~every ant disappeared~~ (batch 12 Short) · ~~a fast-spinning early Earth with few-hour days~~ (batch 11)
+Earth: ~~it never stopped raining~~ (batch 14) · ~~every volcano erupted at once~~ (batch 07) · ~~oceans twice as deep~~ (batch 13 Short) · ~~every ant disappeared~~ (batch 12 Short) · ~~a fast-spinning early Earth with few-hour days~~ (batch 11)
 Human body: ~~only drinking seawater~~ (batch 10 Short) · ~~frozen and woken in 100 years~~ (batch 12) · ~~blue copper-based blood like an octopus~~ (batch 08 Short) · ~~breathing with a bird's lungs~~ (batch 08) · ~~humans kept their tails~~ (batch 10) · ~~a tardigrade's survival tricks~~ (batch 09)
