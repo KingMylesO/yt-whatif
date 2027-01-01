@@ -59,6 +59,9 @@
 - What If Another Galaxy Hit the Milky Way? (long; Gaia-Sausage-Enceladus merger study, 16 Dec 2026; Chandra's closest early black hole pair, Dec 2026) — Shorts: Two Galaxies Collide. Almost No Stars Touch.; What If Earth Were Inside a Nebula? (owner's backlog); What If You Could See the Solar Wind? (NASA PUNCH, 9 Dec 2026); What If You Never Forgot Anything? (Nature Neuroscience, Dec 2026)
 - What If Earth Stopped Spinning? (long; owner's backlog) — Shorts: If Earth Stopped Spinning, the Oceans Would Leave; What If Earth Spun Backwards? (Mikolajewicz et al. 2018); What If Your Windows Grew on Trees? (transparent wood, Nov–Dec 2026); What If Earth Had Twice as Much Ocean? (owner's backlog)
 
+## Batch 14 (2027-01-01, Friday) — IN PRODUCTION
+- What If Mars Is Alive Right Now? (long; Dec 2026 Mars-life papers) · What If It Never Stopped Raining? (long; owner's backlog) · Shorts: no spacesuit on Mars, diamond rain, the eclipse that never ends (2 Aug 2027), swapping your mitochondria (NASA NIAC Phase II, Dec 2026) · Crush Files #6 (forgetting words), #7 (love at first sight)
+
 ## The Crush Files
 - #1 What Your Brain Does When Your Crush Texts Back (Short, made 2026-11-20) — uploaded Unlisted 2026-11-21: https://www.youtube.com/shorts/T460l6IQHBI
 - #2 Why You Blush Around Your Crush (batch 07, 2026-11-27) — https://www.youtube.com/shorts/OjHkAsKYO3k
